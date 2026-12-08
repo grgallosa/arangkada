@@ -1,0 +1,29 @@
+{
+  "name": "arangkada",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": "^20.19.0 || >=22.12.0" },
+  "type": "module",
+  "description": "Arangkada — free, offline-ready LTO (Philippines) written-exam reviewer",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run validate && vite build",
+    "preview": "vite preview",
+    "test": "node --test src/lib/*.test.js scripts/*.test.mjs",
+    "validate": "node scripts/validate-data.mjs",
+    "data:revise": "node scripts/revise-data.mjs",
+    "images": "node scripts/optimize-images.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "ajv": "^8.20.0",
+    "sharp": "^0.35.6",
+    "svgo": "^4.1.0",
+    "vite": "^8.4.1"
+  }
+}

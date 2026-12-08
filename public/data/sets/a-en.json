@@ -1,0 +1,1869 @@
+{
+  "set": "A-EN",
+  "exam": "A",
+  "license_codes": [
+    "A",
+    "A1"
+  ],
+  "language": "en",
+  "questions": [
+    {
+      "id": "A-EN-1-01",
+      "part": 1,
+      "number": 1,
+      "question": "What sign will constitute an offense if it will be disregarded?",
+      "choices": {
+        "A": "Regulatory sign",
+        "B": "Warning sign",
+        "C": "Informative sign"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-02",
+      "part": 1,
+      "number": 2,
+      "question": "A flashing green light means:",
+      "choices": {
+        "A": "full stop",
+        "B": "proceed with caution",
+        "C": "slow down and be ready to stop where a pedestrian cross the street"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-03",
+      "part": 1,
+      "number": 3,
+      "question": "What does this traffic sign mean?",
+      "choices": {
+        "A": "Pedestrian crossing",
+        "B": "Starting point for walking",
+        "C": "Traffic light signals ahead"
+      },
+      "answer": "C",
+      "image_description": "Red-bordered warning triangle showing a traffic light with red, amber, and green lenses.",
+      "image_file": "road-signs/traffic-lights-warning-sign.v1.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
+    },
+    {
+      "id": "A-EN-1-04",
+      "part": 1,
+      "number": 4,
+      "question": "A pedestrian runs across the street when you are about to move off from a red light. What should you do?",
+      "choices": {
+        "A": "Blow horn once and allow the pedestrian to cross",
+        "B": "Wait until the pedestrian crossed",
+        "C": "Expect the pedestrian to walk back"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-05",
+      "part": 1,
+      "number": 5,
+      "question": "A driver while on a highway shall yield the right-of-way to:",
+      "choices": {
+        "A": "pedestrians crossing within a crosswalk",
+        "B": "pedestrians crossing at an intersection where the movement of traffic is being regulated by a traffic enforcer",
+        "C": "vehicles about to enter the highway"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-06",
+      "part": 1,
+      "number": 6,
+      "question": "Among the list, who are exempted from speed limits?",
+      "choices": {
+        "A": "Drivers evading apprehension",
+        "B": "Doctors or their drivers going to an emergency",
+        "C": "Drivers of high ranking officials of the government"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-07",
+      "part": 1,
+      "number": 7,
+      "question": "When do you need to switch on your turn signal?",
+      "choices": {
+        "A": "After turning",
+        "B": "While turning",
+        "C": "Before turning"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-08",
+      "part": 1,
+      "number": 8,
+      "question": "What is the maximum penalty for driving under the influence of liquor or prohibited drugs?",
+      "choices": {
+        "A": "6 months suspension",
+        "B": "1 year suspension",
+        "C": "Perpetual revocation of license"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-09",
+      "part": 1,
+      "number": 9,
+      "question": "If the brake light of the vehicle in front of you lights up, you should:",
+      "choices": {
+        "A": "prepare to brake",
+        "B": "press the horn",
+        "C": "turn right or left"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-10",
+      "part": 1,
+      "number": 10,
+      "question": "The primary objective of looking ahead while driving is:",
+      "choices": {
+        "A": "to check for the presence of traffic enforcers",
+        "B": "to check the traffic ahead and changes of road condition",
+        "C": "to check for road crash"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-11",
+      "part": 1,
+      "number": 11,
+      "question": "What is the meaning of this traffic light?",
+      "choices": {
+        "A": "Prepare to stop",
+        "B": "Stop if the red light comes",
+        "C": "Stop if necessary"
+      },
+      "answer": "A",
+      "image_description": "Traffic light with the yellow middle light illuminated.",
+      "image_file": "road-signs/yellow-traffic-light-illuminated.v1.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
+    },
+    {
+      "id": "A-EN-1-12",
+      "part": 1,
+      "number": 12,
+      "question": "You are planning a long trip. Do you need to plan rest stops?",
+      "choices": {
+        "A": "No, you will arrive to your destination faster",
+        "B": "No, only fuel stops will be needed",
+        "C": "Yes, regular stops help avoid mental and physical fatigue"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-13",
+      "part": 1,
+      "number": 13,
+      "question": "During period of illness, your ability to drive may be impaired. You must:",
+      "choices": {
+        "A": "only take smaller doses of any medicine at all times to ensure safety",
+        "B": "see your doctor each time before you drive, especially for long trips",
+        "C": "be physically and mentally fit and do not drive after taking medicine"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-14",
+      "part": 1,
+      "number": 14,
+      "question": "Under R.A. 10666 also known as Children’s Safety on Motorcycle Act, the child must grasp the rider’s waist, can step and rest his/her feet comfortably on the foot peg, and ________________ .",
+      "choices": {
+        "A": "he/she must be at least five (5) feet in height",
+        "B": "he/she must wear standard protective helmet",
+        "C": "he/she must have parent’s consent"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-15",
+      "part": 1,
+      "number": 15,
+      "question": "A blinking yellow traffic light means?",
+      "choices": {
+        "A": "Slow down and proceed if there is no danger",
+        "B": "Wait for the green light",
+        "C": "Stop and wait for the traffic light to change"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-16",
+      "part": 1,
+      "number": 16,
+      "question": "When do you need to check your engine oil level?",
+      "choices": {
+        "A": "When the engine is hot",
+        "B": "When the engine is running",
+        "C": "When the engine is cold"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-17",
+      "part": 1,
+      "number": 17,
+      "question": "Yellow box pavement marking is painted within intersections where no vehicle is allowed to ___________ .",
+      "choices": {
+        "A": "pass",
+        "B": "blow horn",
+        "C": "stop"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-18",
+      "part": 1,
+      "number": 18,
+      "question": "What should the driver do if he/she is already within the intersection when the yellow traffic light comes?",
+      "choices": {
+        "A": "Slow down to allow other vehicles to cross",
+        "B": "Stop automatically on the road",
+        "C": "The driver may continue driving with caution"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-19",
+      "part": 1,
+      "number": 19,
+      "question": "Why are rumble strips installed across the road?",
+      "choices": {
+        "A": "To help you keep the correct separation distance",
+        "B": "To help you choose the correct lane",
+        "C": "To make you alert and aware of your speed"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-20",
+      "part": 1,
+      "number": 20,
+      "question": "Which one is a mandate of LTO?",
+      "choices": {
+        "A": "Issue certificate of emission compliance",
+        "B": "Register roadworthy and emission complaint motor vehicles",
+        "C": "Issue certificate of public convenience"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-21",
+      "part": 1,
+      "number": 21,
+      "question": "When a driver sees the yellow light signal changes to red, a vehicle is already in the intersection to turn left or right may ___________ .",
+      "choices": {
+        "A": "slow down to allow other vehicles to proceed",
+        "B": "stop automatically on the road",
+        "C": "continue to proceed through the intersection even if the light on the signal to the left / right is red"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-22",
+      "part": 1,
+      "number": 22,
+      "question": "Motorcycle riders must exercise safety and care at all times. To do so, they are required to wear:",
+      "choices": {
+        "A": "helmets intended for construction works",
+        "B": "standard protective helmets",
+        "C": "a policeman cap or gloves"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-23",
+      "part": 1,
+      "number": 23,
+      "question": "Where would you see this sign?",
+      "choices": {
+        "A": "At the side of the road",
+        "B": "At playground areas",
+        "C": "School pedestrian crossing"
+      },
+      "answer": "C",
+      "image_description": "Yellow-green circle with black border showing two walking pedestrians (a child and an adult)",
+      "image_file": "road-signs/pedestrian-crossing.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
+    },
+    {
+      "id": "A-EN-1-24",
+      "part": 1,
+      "number": 24,
+      "question": "How can you avoid wasting fuel?",
+      "choices": {
+        "A": "By filling up the saddle and top box",
+        "B": "By servicing your vehicle less regularly",
+        "C": "By having your vehicle properly serviced and maintained"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-25",
+      "part": 1,
+      "number": 25,
+      "question": "What does this traffic sign mean?",
+      "choices": {
+        "A": "Stop",
+        "B": "Do not enter",
+        "C": "No entry for all types of vehicles"
+      },
+      "answer": "A",
+      "image_description": "Red octagonal STOP sign.",
+      "image_file": "road-signs/stop-sign.v1.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
+    },
+    {
+      "id": "A-EN-1-26",
+      "part": 1,
+      "number": 26,
+      "question": "In case a road crash involving physical injury, the first duty of the involved driver is:",
+      "choices": {
+        "A": "attend to the injured person and call for help",
+        "B": "report the incident to a hospital",
+        "C": "report the incident to the nearest police station"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-27",
+      "part": 1,
+      "number": 27,
+      "question": "You service your own vehicle. How should you get rid of the old engine oil?",
+      "choices": {
+        "A": "Tip it into a hole in the ground",
+        "B": "Dispose it properly",
+        "C": "Put it into your dust bin"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-28",
+      "part": 1,
+      "number": 28,
+      "question": "What is the maximum and allowable width of the saddle box or bag?",
+      "choices": {
+        "A": "14 inches from both sides",
+        "B": "16 inches from both sides",
+        "C": "18 inches from both sides"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-29",
+      "part": 1,
+      "number": 29,
+      "question": "When more than one driver arrived at a four-way stop, who has the right-of-way?",
+      "choices": {
+        "A": "The driver who arrived first should be the first to go",
+        "B": "The last driver to arrive should be the first to go",
+        "C": "The driver of the larger vehicle should be the first to go"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-30",
+      "part": 1,
+      "number": 30,
+      "question": "How much is the imposed fine and penalty for the first offense if you violate the R.A. 10666 on Safety of Children Aboard Motorcycle?",
+      "choices": {
+        "A": "Php 1,500",
+        "B": "Php 3,000",
+        "C": "Php 5,000"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-31",
+      "part": 1,
+      "number": 31,
+      "question": "How does alcohol affect you?",
+      "choices": {
+        "A": "It speeds up your reaction",
+        "B": "It improves your coordination",
+        "C": "It reduces your concentration"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-32",
+      "part": 1,
+      "number": 32,
+      "question": "What is the meaning of “beating the red light”?",
+      "choices": {
+        "A": "Driving faster upon seeing a yellow/amber light",
+        "B": "Stopping on the green light",
+        "C": "Stopping suddenly"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-33",
+      "part": 1,
+      "number": 33,
+      "question": "Under R.A. 10666, which of the following prohibits the rider to convey a child?",
+      "choices": {
+        "A": "Where a speed limit of more than 40 kph is imposed",
+        "B": "Where a speed limit of more than 50 kph is imposed",
+        "C": "Where a speed limit of more than 60 kph is imposed"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-34",
+      "part": 1,
+      "number": 34,
+      "question": "What should you do whenever you are driving on a highway with a lot of potholes?",
+      "choices": {
+        "A": "Increase speed",
+        "B": "Decrease speed",
+        "C": "Always change lane"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-35",
+      "part": 1,
+      "number": 35,
+      "question": "Using a backbone motorcycle, which stand do you need to use when parking overnight?",
+      "choices": {
+        "A": "Side stand",
+        "B": "Cross stand",
+        "C": "Center stand"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-36",
+      "part": 1,
+      "number": 36,
+      "question": "What does this traffic sign mean?",
+      "choices": {
+        "A": "Dangerous right curve",
+        "B": "Dangerous left curve",
+        "C": "Dangerous curve"
+      },
+      "answer": "A",
+      "image_description": "Red-bordered warning triangle with a black arrow curving to the right.",
+      "image_file": "road-signs/warning-right-turn.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
+    },
+    {
+      "id": "A-EN-1-37",
+      "part": 1,
+      "number": 37,
+      "question": "Ahead of you is a vehicle with a flashing yellow light. This means it is:",
+      "choices": {
+        "A": "broken down vehicle",
+        "B": "slow moving",
+        "C": "a doctor’s car"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-38",
+      "part": 1,
+      "number": 38,
+      "question": "What should you do if the road is wet?",
+      "choices": {
+        "A": "Increase your speed",
+        "B": "Keep on swerving",
+        "C": "Slow down"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-39",
+      "part": 1,
+      "number": 39,
+      "question": "What comes next after this traffic light?",
+      "choices": {
+        "A": "Blue",
+        "B": "Green",
+        "C": "Red"
+      },
+      "answer": "C",
+      "image_description": "Traffic light with the yellow middle light illuminated.",
+      "image_file": "road-signs/yellow-traffic-light-illuminated.v1.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
+    },
+    {
+      "id": "A-EN-1-40",
+      "part": 1,
+      "number": 40,
+      "question": "Which of the traffic lights requires you to prepare for a stop?",
+      "choices": {
+        "A": "Yellow/Amber",
+        "B": "Green",
+        "C": "Red"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-41",
+      "part": 1,
+      "number": 41,
+      "question": "A blue traffic light means:",
+      "choices": {
+        "A": "Go",
+        "B": "Stop",
+        "C": "None, there are no blue traffic lights"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-42",
+      "part": 1,
+      "number": 42,
+      "question": "What does this traffic sign mean?",
+      "choices": {
+        "A": "No cars",
+        "B": "Cars only",
+        "C": "No motorcycles"
+      },
+      "answer": "C",
+      "image_description": "Red circle with diagonal slash over a motorcycle with rider",
+      "image_file": "road-signs/no-motorcycles.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
+    },
+    {
+      "id": "A-EN-1-43",
+      "part": 1,
+      "number": 43,
+      "question": "You are entering an area of roadworks where there is a temporary “No Overtaking” sign. You must:",
+      "choices": {
+        "A": "obey the sign only during rush hour",
+        "B": "follow the sign as advised",
+        "C": "obey only when a traffic enforcer is on duty"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-44",
+      "part": 1,
+      "number": 44,
+      "question": "How much is the penalty for the second offenses of R.A. 10666 Children’s Safety on Motorcycle Act of 2015?",
+      "choices": {
+        "A": "Php 1,000.00",
+        "B": "Php 5,000.00",
+        "C": "Php 7,000.00"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-45",
+      "part": 1,
+      "number": 45,
+      "question": "What should you do when you approach a roadwork with a temporary maximum speed limit sign?",
+      "choices": {
+        "A": "Comply with the sign at all times",
+        "B": "Comply with the sign during the day",
+        "C": "Comply with the sign when the lanes are narrow"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-46",
+      "part": 1,
+      "number": 46,
+      "question": "A “No Parking” sign means:",
+      "choices": {
+        "A": "a motorist can park provided that he/she is driving a private vehicle",
+        "B": "a motorist cannot do a temporary stop otherwise he/she will be apprehended for disregarding traffic sign",
+        "C": "a motorist can make a temporary stop, within a reasonable time to load or unload but must not obstruct other vehicles"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-47",
+      "part": 1,
+      "number": 47,
+      "question": "You approach an intersection with malfunctioning traffic signals. What should you do?",
+      "choices": {
+        "A": "Treat the intersection as if there were “Stop” signs in all directions",
+        "B": "Increase your speed because the intersection is clear",
+        "C": "Slow down and wait for a traffic enforcer"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-48",
+      "part": 1,
+      "number": 48,
+      "question": "If you encounter emergency vehicles such as an ambulance, a fire truck and police cars on the road with sirens on, what should you do?",
+      "choices": {
+        "A": "Ignore them since you have no business interfering with their jobs",
+        "B": "Give way by pulling in to the left or right side of the road depending on the circumstances",
+        "C": "Obstruct their passage and never allow them to pass through"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-49",
+      "part": 1,
+      "number": 49,
+      "question": "What does this traffic sign mean?",
+      "choices": {
+        "A": "No parking",
+        "B": "No overtaking",
+        "C": "No entry on all types of vehicles"
+      },
+      "answer": "B",
+      "image_description": "Red circle with diagonal slash over two side-by-side cars (one red, one black)",
+      "image_file": "road-signs/no-overtaking.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
+    },
+    {
+      "id": "A-EN-1-50",
+      "part": 1,
+      "number": 50,
+      "question": "It is the car’s turn and brake signals have failed, so the driver is using hand gestures to signal instead. What is the driver’s intention?",
+      "choices": {
+        "A": "Increase speed",
+        "B": "Turn left",
+        "C": "Turn right"
+      },
+      "answer": "C",
+      "image_description": "Illustration of a driver's arm out of the car window, forearm raised upward, labeled 'Turn'",
+      "image_file": "road-signs/right-turn.webp",
+      "duplicate_of": null,
+      "image_width": 1024,
+      "image_height": 1024
+    },
+    {
+      "id": "A-EN-1-51",
+      "part": 1,
+      "number": 51,
+      "question": "What does this traffic sign mean?",
+      "choices": {
+        "A": "No swerving",
+        "B": "Change lane",
+        "C": "Dangerous curve ahead"
+      },
+      "answer": "C",
+      "image_description": "Red-bordered warning triangle with a black reverse-curve arrow.",
+      "image_file": "road-signs/warning-double-bend-left-first.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
+    },
+    {
+      "id": "A-EN-1-52",
+      "part": 1,
+      "number": 52,
+      "question": "What is the authority granted by LTO to a person who desires to learn to operate a motor vehicle valid for a period of one year?",
+      "choices": {
+        "A": "Non-Professional Driver’s License",
+        "B": "Professional Driver’s License",
+        "C": "Student Driver’s Permit"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-53",
+      "part": 1,
+      "number": 53,
+      "question": "Signs that are round, inverted triangle or octagonal and with red colored border are called:",
+      "choices": {
+        "A": "regulatory signs",
+        "B": "warning signs",
+        "C": "informative signs"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-54",
+      "part": 1,
+      "number": 54,
+      "question": "You arrive at a crossroad. You want to turn left, and you have a green arrow light. Can you proceed?",
+      "choices": {
+        "A": "Yes, you can turn left, as this is a “protected” turn where no other cars are allowed to enter the intersection",
+        "B": "No, you cannot turn left unless you have a green left pointing arrow",
+        "C": "Yes, you can turn left, however you may still need to yield to pedestrians and incoming traffic"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-55",
+      "part": 1,
+      "number": 55,
+      "question": "What should be done first before changing lanes?",
+      "choices": {
+        "A": "Make signal",
+        "B": "Check the traffic ahead",
+        "C": "Check mirrors for traffic behind"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-56",
+      "part": 1,
+      "number": 56,
+      "question": "When is it legal to use the shoulder of a road when overtaking another vehicle?",
+      "choices": {
+        "A": "When the vehicle in front of you is making a right turn",
+        "B": "When the vehicle in front of you is visibly signaling to make a left turn",
+        "C": "During normal circumstances, you are not legally allowed to pass using the shoulder of a road"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-57",
+      "part": 1,
+      "number": 57,
+      "question": "This action can cause you to skid and lose control when you make an abrupt move especially on a wet and possibly slippery road.",
+      "choices": {
+        "A": "Improper braking",
+        "B": "Turning too slow",
+        "C": "Accelerating too slow"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-58",
+      "part": 1,
+      "number": 58,
+      "question": "To help reduce air pollution using your brake, what should you do?",
+      "choices": {
+        "A": "Brake properly",
+        "B": "Brake frequently",
+        "C": "Brake suddenly"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-1-59",
+      "part": 1,
+      "number": 59,
+      "question": "What does this traffic sign mean?",
+      "choices": {
+        "A": "No U-turn",
+        "B": "Dangerous left bend",
+        "C": "Dangerous right bend"
+      },
+      "answer": "A",
+      "image_description": "White sign showing a U-turn arrow crossed by a red prohibition circle and slash, with NO U TURN wording.",
+      "image_file": "road-signs/no-u-turn.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
+    },
+    {
+      "id": "A-EN-1-60",
+      "part": 1,
+      "number": 60,
+      "question": "You should not use a mobile phone while riding a motorcycle because:",
+      "choices": {
+        "A": "reception is poor when the engine is running",
+        "B": "it will affect your vehicle’s electronic system",
+        "C": "it is prohibited by law and it distracts your attention while driving"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-2-01",
+      "part": 2,
+      "number": 1,
+      "question": "After turning right from an intersection into a one-way street, which lane should you choose?",
+      "choices": {
+        "A": "Stay on the rightmost lane",
+        "B": "Stay on the innermost lane",
+        "C": "Stay on the center of the road"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-2-02",
+      "part": 2,
+      "number": 2,
+      "question": "A person with disability can possess a driver’s license if:",
+      "choices": {
+        "A": "the driving conditions are indicated on the DL",
+        "B": "it is expressly written on the student permit",
+        "C": "he/she is accompanied by a qualified instructor"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-2-03",
+      "part": 2,
+      "number": 3,
+      "question": "What is the meaning of this traffic sign?",
+      "choices": {
+        "A": "Speed limit on this area must not be less than 60 kph",
+        "B": "Speed limit on this area is 60 kph",
+        "C": "This zone is 60 km long"
+      },
+      "answer": "B",
+      "image_description": "Square white sign with a red-ringed '60' and the word ZONE",
+      "image_file": "road-signs/speed-limit-zone-60.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
+    },
+    {
+      "id": "A-EN-2-04",
+      "part": 2,
+      "number": 4,
+      "question": "The mandate of LTO is to register roadworthy and emission-compliant motor vehicles, put order on the roads, and to ____.",
+      "choices": {
+        "A": "observe cleanliness on the road",
+        "B": "license quality drivers",
+        "C": "formulate franchising guidelines of PUVs"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-2-05",
+      "part": 2,
+      "number": 5,
+      "question": "What is the maximum penalty for a habitual violator of R.A. 10666 also known as Children’s Safety on Motorcycle Act?",
+      "choices": {
+        "A": "Imprisonment of six years",
+        "B": "Fine of Php 50,000",
+        "C": "Revocation of driver’s license"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-2-06",
+      "part": 2,
+      "number": 6,
+      "question": "What does this sign mean?",
+      "choices": {
+        "A": "No entry",
+        "B": "No parking",
+        "C": "No through road"
+      },
+      "answer": "A",
+      "image_description": "Red circular No Entry sign with a white horizontal bar.",
+      "image_file": "road-signs/no-entry.v1.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
+    },
+    {
+      "id": "A-EN-2-07",
+      "part": 2,
+      "number": 7,
+      "question": "Changing lanes at an intersection is:",
+      "choices": {
+        "A": "very safe",
+        "B": "safe",
+        "C": "unsafe"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-2-08",
+      "part": 2,
+      "number": 8,
+      "question": "Parking is allowed if the vehicle is:",
+      "choices": {
+        "A": "beyond 4 meters of a fire hydrant",
+        "B": "within 3 meters of the intersection of curve lines",
+        "C": "within an intersection"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-2-09",
+      "part": 2,
+      "number": 9,
+      "question": "What does this traffic sign mean?",
+      "choices": {
+        "A": "Approach to intersection",
+        "B": "Highway ahead",
+        "C": "Merging traffic ahead"
+      },
+      "answer": "A",
+      "image_description": "Red-bordered warning triangle with a black crossroads symbol.",
+      "image_file": "road-signs/warning-crossroads.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
+    },
+    {
+      "id": "A-EN-2-10",
+      "part": 2,
+      "number": 10,
+      "question": "Under which of these circumstances it is permissible to use a mobile phone while driving a motor vehicle?",
+      "choices": {
+        "A": "If it is an important call",
+        "B": "If the traffic is light",
+        "C": "None of the above"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-2-11",
+      "part": 2,
+      "number": 11,
+      "question": "What should you do if a traffic police officer directed you to drive through a red light or stop sign?",
+      "choices": {
+        "A": "You must not obey or you will be apprehended",
+        "B": "You must obey",
+        "C": "You must ignore the police and wait for the green light. This is in accordance with traffic enforcer’s implementing rules and regulations"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-2-12",
+      "part": 2,
+      "number": 12,
+      "question": "What is the meaning of this traffic light?",
+      "choices": {
+        "A": "Stop before the stop line",
+        "B": "Continue driving if there is no obstruction",
+        "C": "Stop as directed by the traffic enforcer"
+      },
+      "answer": "A",
+      "image_description": "Traffic light with the red top light illuminated.",
+      "image_file": "road-signs/red-traffic-light-illuminated.v1.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
+    },
+    {
+      "id": "A-EN-2-13",
+      "part": 2,
+      "number": 13,
+      "question": "It is more dangerous to turn left than to turn right because ____.",
+      "choices": {
+        "A": "the road has lanes",
+        "B": "vehicles coming from opposite direction are faster",
+        "C": "there are more vendors on the right side of the road"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-2-14",
+      "part": 2,
+      "number": 14,
+      "question": "A driver must not park or stop at the side of the road of a “Stop” sign when it is within:",
+      "choices": {
+        "A": "3 meters",
+        "B": "5 meters",
+        "C": "6 meters"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-2-15",
+      "part": 2,
+      "number": 15,
+      "question": "What does this sign mean?",
+      "choices": {
+        "A": "You can park on the days shown",
+        "B": "No parking anytime",
+        "C": "No parking at all from Monday to Friday"
+      },
+      "answer": "C",
+      "image_description": "White sign with a red-crossed 'P' symbol and the text 'ANYTIME Mon-Fri' with a double-headed arrow",
+      "image_file": "road-signs/no-parking-anytime-mon-fri.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
+    },
+    {
+      "id": "A-EN-2-16",
+      "part": 2,
+      "number": 16,
+      "question": "Double broken white lines on the road means:",
+      "choices": {
+        "A": "it is prohibited to overtake on the left side",
+        "B": "it is prohibited to overtake on the right side",
+        "C": "you are allowed to overtake on the left or right if there is no danger"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-2-17",
+      "part": 2,
+      "number": 17,
+      "question": "Who is responsible for not overloading vehicle?",
+      "choices": {
+        "A": "The driver or rider of the vehicle",
+        "B": "The person who loaded the vehicle",
+        "C": "The owner of the vehicle"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-2-18",
+      "part": 2,
+      "number": 18,
+      "question": "What does this traffic sign mean?",
+      "choices": {
+        "A": "Approach to intersection merging traffic",
+        "B": "Approach to intersection side road",
+        "C": "Approach to highway"
+      },
+      "answer": "B",
+      "image_description": "Red-bordered warning triangle showing a side road joining from the right.",
+      "image_file": "road-signs/warning-side-junction.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
+    },
+    {
+      "id": "A-EN-2-19",
+      "part": 2,
+      "number": 19,
+      "question": "You can overtake in a highway if it has two lanes with:",
+      "choices": {
+        "A": "broken white lines",
+        "B": "continuous white line",
+        "C": "continuous yellow line"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-2-20",
+      "part": 2,
+      "number": 20,
+      "question": "What is the appropriate action if you feel sleepy while driving?",
+      "choices": {
+        "A": "Turn on the radio very loudly",
+        "B": "Drive faster",
+        "C": "Park at a rest stop and rest"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-2-21",
+      "part": 2,
+      "number": 21,
+      "question": "What does this traffic sign mean?",
+      "choices": {
+        "A": "Minumum speed 30 kph",
+        "B": "End of maximum Speed",
+        "C": "End of minimum Speed"
+      },
+      "answer": "C",
+      "image_description": "Blue circle with white '30' and a red diagonal slash",
+      "image_file": "road-signs/end-of-minimum-speed-30.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
+    },
+    {
+      "id": "A-EN-2-22",
+      "part": 2,
+      "number": 22,
+      "question": "The Temporary Operator’s Permit (TOP) authorizes the apprehended driver to operate motor vehicle for a period not exceeding:",
+      "choices": {
+        "A": "72 hours",
+        "B": "1 week",
+        "C": "15 days"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-2-23",
+      "part": 2,
+      "number": 23,
+      "question": "Road rage is violent anger caused by the stress and frustration involved in driving a motor vehicle in difficult conditions, especially when the driver is experiencing ______________ .",
+      "choices": {
+        "A": "heavy traffic of gridlock",
+        "B": "happiness and wellness",
+        "C": "light traffic along a busy road"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-2-24",
+      "part": 2,
+      "number": 24,
+      "question": "What does this traffic sign mean?",
+      "choices": {
+        "A": "Downhill course",
+        "B": "Uphill course",
+        "C": "Humps ahead"
+      },
+      "answer": "B",
+      "image_description": "Red-bordered warning triangle showing a steep uphill slope.",
+      "image_file": "road-signs/warning-uphill.v1.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
+    },
+    {
+      "id": "A-EN-2-25",
+      "part": 2,
+      "number": 25,
+      "question": "You may drive over a pathway ____.",
+      "choices": {
+        "A": "if no pedestrian are near",
+        "B": "to get into a property",
+        "C": "to overtake slow-moving traffic"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-2-26",
+      "part": 2,
+      "number": 26,
+      "question": "What does the law require you to do upon approaching an intersection with a stop sign?",
+      "choices": {
+        "A": "Yield right-of-way if necessary to vehicles approaching from left to right",
+        "B": "Stop and proceed when it is safe to do so",
+        "C": "Slow down and proceed when it is safe to do so"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-2-27",
+      "part": 2,
+      "number": 27,
+      "question": "A blue traffic sign says “60 kph”. What should you do?",
+      "choices": {
+        "A": "Drive at a maximum of 60 kph",
+        "B": "Drive at a minimum of 60 kph",
+        "C": "Drive at 60 minutes per kilometer"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-2-28",
+      "part": 2,
+      "number": 28,
+      "question": "What should you do when the brake lights of the vehicle in front of you activates?",
+      "choices": {
+        "A": "Prepare to brake",
+        "B": "Press the horn",
+        "C": "Turn right or left"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-2-29",
+      "part": 2,
+      "number": 29,
+      "question": "Where should you position your vehicle when you are planning to turn left into a minor road?",
+      "choices": {
+        "A": "In the middle of the road",
+        "B": "On the rightmost part of the road",
+        "C": "On the leftmost part of the road"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-2-30",
+      "part": 2,
+      "number": 30,
+      "question": "What do you mean by “double white line” line?",
+      "choices": {
+        "A": "To pass a vehicle that is towing a trailer",
+        "B": "To pass traffic is queuing back at junction",
+        "C": "Separating lanes of traffic moving from opposite direction"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-2-31",
+      "part": 2,
+      "number": 31,
+      "question": "Where should you install your saddle bag or box?",
+      "choices": {
+        "A": "Not more than 10 cm higher than the rider’s seat",
+        "B": "Higher than the rider’s seat",
+        "C": "Not higher than the rider’s seat"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-2-32",
+      "part": 2,
+      "number": 32,
+      "question": "The vehicle is parked if:",
+      "choices": {
+        "A": "it is not moving while loading passengers",
+        "B": "it is not moving while unloading passengers",
+        "C": "it is at stand and the engine is turned off"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-2-33",
+      "part": 2,
+      "number": 33,
+      "question": "What does this traffic sign mean?",
+      "choices": {
+        "A": "Slippery road",
+        "B": "Winding road",
+        "C": "Curve road"
+      },
+      "answer": "A",
+      "image_description": "Red-bordered warning triangle with a car and skid marks indicating a slippery road.",
+      "image_file": "road-signs/slipery-road.v1.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
+    },
+    {
+      "id": "A-EN-2-34",
+      "part": 2,
+      "number": 34,
+      "question": "The proper hand signal for a left turn is:",
+      "choices": {
+        "A": "left arm straight in horizontal position",
+        "B": "left arm at elbow hand pointing up",
+        "C": "left hand down and hang pointing to the ground"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-2-35",
+      "part": 2,
+      "number": 35,
+      "question": "Single white broken line on a two (2) way lane road means:",
+      "choices": {
+        "A": "passing or overtaking can be made anytime",
+        "B": "absolutely no overtaking",
+        "C": "it separates traffic moving in opposite directions"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-2-36",
+      "part": 2,
+      "number": 36,
+      "question": "What is the meaning of this traffic sign?",
+      "choices": {
+        "A": "No entry for vehicles with 30 years age",
+        "B": "Minimum speed limit",
+        "C": "End of maximum speed limit"
+      },
+      "answer": "C",
+      "image_description": "White rectangular sign showing END above a red-ringed 60 speed limit.",
+      "image_file": "road-signs/end-speed-60.v1.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
+    },
+    {
+      "id": "A-EN-2-37",
+      "part": 2,
+      "number": 37,
+      "question": "What should be done first before changing lanes?",
+      "choices": {
+        "A": "Make a quick change of lane",
+        "B": "Check the traffic ahead and make signal",
+        "C": "Blow your horn then carefully change lane"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-2-38",
+      "part": 2,
+      "number": 38,
+      "question": "A “No Stopping” sign means you:",
+      "choices": {
+        "A": "can stop quickly if you are loading or unloading a passenger",
+        "B": "cannot stop unless receiving a call",
+        "C": "cannot stop unless directed by a traffic officer"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-2-39",
+      "part": 2,
+      "number": 39,
+      "question": "What does this traffic sign mean?",
+      "choices": {
+        "A": "Road works",
+        "B": "Slippery road",
+        "C": "Uneven light signals ahead"
+      },
+      "answer": "A",
+      "image_description": "Red-bordered warning triangle with a black figure shoveling",
+      "image_file": "road-signs/warning-road-works.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
+    },
+    {
+      "id": "A-EN-2-40",
+      "part": 2,
+      "number": 40,
+      "question": "This traffic sign means “Yield the right-of-way”:",
+      "choices": {
+        "A": "inverted triangle",
+        "B": "vertical triangle",
+        "C": "horizontal triangle"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-2-41",
+      "part": 2,
+      "number": 41,
+      "question": "The choice of the speed may depend on the:",
+      "choices": {
+        "A": "roadworthiness of the motor vehicle being driven",
+        "B": "skills of the driver",
+        "C": "all of the above"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-2-42",
+      "part": 2,
+      "number": 42,
+      "question": "What does this traffic sign mean?",
+      "choices": {
+        "A": "Dangerous left double curve",
+        "B": "Dangerous curve",
+        "C": "Dangerous right double curve"
+      },
+      "answer": "C",
+      "image_description": "Red-bordered warning triangle with a black double curve beginning to the right.",
+      "image_file": "road-signs/warning-double-bend-right-first.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
+    },
+    {
+      "id": "A-EN-2-43",
+      "part": 2,
+      "number": 43,
+      "question": "What is the primary purpose of using the vehicle’s horn?",
+      "choices": {
+        "A": "To make beautiful sounds for all motorist to hear",
+        "B": "To create noise and avoid distractions",
+        "C": "To give warning to avoid road crash"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-2-44",
+      "part": 2,
+      "number": 44,
+      "question": "You were invited to a dinner party. You know that you will have to drive afterwards. What is your best course of action?",
+      "choices": {
+        "A": "Eat a hot meal with your alcohol drink",
+        "B": "Avoid mixing your alcohol drinks",
+        "C": "Not drink any alcohol at all"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-2-45",
+      "part": 2,
+      "number": 45,
+      "question": "You approach a junction. The traffic lights are not working. A traffic enforcer gives this signal. You should:",
+      "choices": {
+        "A": "stop at the stop line",
+        "B": "turn left only",
+        "C": "stop level with the officer’s arm"
+      },
+      "answer": "A",
+      "image_description": "Photo of a traffic enforcer in a yellow jacket with one arm raised",
+      "image_file": "road-signs/stop-sign-enforcer.webp",
+      "duplicate_of": null,
+      "image_width": 1167,
+      "image_height": 1167
+    },
+    {
+      "id": "A-EN-2-46",
+      "part": 2,
+      "number": 46,
+      "question": "While driving on a one way direction, you intend to turn left into a minor road. On the approach you should:",
+      "choices": {
+        "A": "keep in the middle of the road",
+        "B": "swing out wide just before turning",
+        "C": "keep well to the left of the road"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-2-47",
+      "part": 2,
+      "number": 47,
+      "question": "What should you do if a railroad crossing has no warning devices?",
+      "choices": {
+        "A": "Increase your speed and cross the tracks quickly but do not forget to wear helmet",
+        "B": "Stop within 15 feet of the railroad crossing, get out of the vehicle, walk through the railroad and check if it is clear",
+        "C": "Slow down, check left and right of the railroad, and then proceed with caution if clear"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-2-48",
+      "part": 2,
+      "number": 48,
+      "question": "What does this traffic sign mean?",
+      "choices": {
+        "A": "Steep left curve",
+        "B": "No left turn",
+        "C": "Dangerous right"
+      },
+      "answer": "A",
+      "image_description": "Red-bordered warning triangle with a black arrow indicating a curve to the left.",
+      "image_file": "road-signs/warning-bend-left.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
+    },
+    {
+      "id": "A-EN-2-49",
+      "part": 2,
+      "number": 49,
+      "question": "A vehicle that enters a roadway from a driveway, alley, or a private road:",
+      "choices": {
+        "A": "must stop and yield the right-of-way to traffic on the roadway and pedestrians",
+        "B": "has the right-of-way to traffic from all directions",
+        "C": "has the right-of-way to traffic especially from the left side of the street"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-2-50",
+      "part": 2,
+      "number": 50,
+      "question": "When being overtaken by a car, what should you do?",
+      "choices": {
+        "A": "Increase speed to avoid being overtaken",
+        "B": "Stay with the current speed",
+        "C": "Press on the brake and allow the overtaking vehicle to pass"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-2-51",
+      "part": 2,
+      "number": 51,
+      "question": "What should you do when you see this traffic light?",
+      "choices": {
+        "A": "Go ahead",
+        "B": "Wait for the red signal",
+        "C": "Go if there is no obstruction on the other side"
+      },
+      "answer": "A",
+      "image_description": "Traffic light with the green bottom light illuminated.",
+      "image_file": "road-signs/green-traffic-light-illuminated.v1.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
+    },
+    {
+      "id": "A-EN-2-52",
+      "part": 2,
+      "number": 52,
+      "question": "A traffic light changes from green to yellow as you approach an intersection. What should you do?",
+      "choices": {
+        "A": "Keep going at your current speed",
+        "B": "Stop, even if in the intersection",
+        "C": "Stop before the intersection or stop line"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-2-53",
+      "part": 2,
+      "number": 53,
+      "question": "What must you do at a flashing yellow traffic signal?",
+      "choices": {
+        "A": "This signal tells you that you cannot turn at this intersection, so continue on straight",
+        "B": "Drive with caution, consider it as a \"Give Way\" sign",
+        "C": "Stop, yield, and proceed when safe"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-2-54",
+      "part": 2,
+      "number": 54,
+      "question": "What does this traffic sign mean?",
+      "choices": {
+        "A": "One way ahead",
+        "B": "Road wide ahead",
+        "C": "Narrow bridge ahead"
+      },
+      "answer": "A",
+      "image_description": "Blue rectangular sign with a white upward arrow",
+      "image_file": "road-signs/one-way-ahead.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
+    },
+    {
+      "id": "A-EN-2-55",
+      "part": 2,
+      "number": 55,
+      "question": "Drinking alcohol before driving is one of the major causes of vehicular road crash because when a driver is drunk he/she is:",
+      "choices": {
+        "A": "arrogant, talkative, with poor judgment and reflexes to perform things safely",
+        "B": "calm, relaxed, and able to perform things accordingly",
+        "C": "able to talk intelligently and coherently and give every appearance of sobriety"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-2-56",
+      "part": 2,
+      "number": 56,
+      "question": "To drive on the road, one must have these documents ready:",
+      "choices": {
+        "A": "DL and Registration and Insurance Policy",
+        "B": "Valid DL and Updated Registration and Insurance Policy",
+        "C": "CPC and Fare Matrix"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-2-57",
+      "part": 2,
+      "number": 57,
+      "question": "What does this traffic sign mean?",
+      "choices": {
+        "A": "Dangerous right double bend",
+        "B": "Dangerous left double bend",
+        "C": "Dangerous curve"
+      },
+      "answer": "B",
+      "image_description": "Red-bordered warning triangle with a black double curve beginning to the left.",
+      "image_file": "road-signs/warning-double-bend-left-first.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
+    },
+    {
+      "id": "A-EN-2-58",
+      "part": 2,
+      "number": 58,
+      "question": "You must not blow the horn of your vehicle unless:",
+      "choices": {
+        "A": "a moving vehicle may cause you danger",
+        "B": "you want to call the attention of a traffic enforcer",
+        "C": "you want to signal your arrival"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-2-59",
+      "part": 2,
+      "number": 59,
+      "question": "Someone is waiting to cross at pedestrian crossing. They are standing on the pavement. You should normally:",
+      "choices": {
+        "A": "go on quickly before they step onto the crossing",
+        "B": "stop, let them cross, wait patiently",
+        "C": "ignore them as they are still on the pavements"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-EN-2-60",
+      "part": 2,
+      "number": 60,
+      "question": "What is the meaning of this traffic sign?",
+      "choices": {
+        "A": "Local speed limit applies",
+        "B": "No waiting",
+        "C": "Speed limit applies / Speed de-restriction"
+      },
+      "answer": "C",
+      "image_description": "White circle with black border and a thick black diagonal band",
+      "image_file": "road-signs/end-of-all-restrictions.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
+    }
+  ]
+}

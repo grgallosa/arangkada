@@ -1,0 +1,2725 @@
+{
+  "set": "A-TL",
+  "exam": "A",
+  "license_codes": [
+    "A",
+    "A1"
+  ],
+  "language": "tl",
+  "questions": [
+    {
+      "id": "A-TL-1-01",
+      "part": 1,
+      "number": 1,
+      "question": "Maaari kang mag-overtake sa highway kung ito ay may dalawang lane na may:",
+      "choices": {
+        "A": "putol-putol na puting linya",
+        "B": "tuloy-tuloy na puting linya",
+        "C": "tuloy-tuloy na dilaw na linya"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-02",
+      "part": 1,
+      "number": 2,
+      "question": "Sa anong pagkakataon maaaring pumarada sa harap ng pasukan ng ospital?",
+      "choices": {
+        "A": "Kung ikaw ay bibili ng gamot",
+        "B": "Kung ikaw ay empleyado ng ospital",
+        "C": "Wala sa mga nabanggit"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-03",
+      "part": 1,
+      "number": 3,
+      "question": "Ang dobleng buong dilaw na linya ay:",
+      "choices": {
+        "A": "hindi dapat tawirin kailanman",
+        "B": "hindi dapat tawirin maliban na lamang kung may pag-iingat",
+        "C": "wala sa pagpipilian"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-04",
+      "part": 1,
+      "number": 4,
+      "question": "Ang sasakyan sa harapan mo ay nag di-dilaw na ilaw. Ang ibig sabihin nito ay:",
+      "choices": {
+        "A": "sira ito",
+        "B": "mabagal na paggalaw",
+        "C": "kotse ng doktor"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-05",
+      "part": 1,
+      "number": 5,
+      "question": "Ano ang ibig sabihin ng senyas trapiko na ito?",
+      "choices": {
+        "A": "Ang itinakdang bilis sa lugar na ito ay hindi bababa sa 60 kph",
+        "B": "Ang itinakdang bilis sa lugar na ito ay 60 kph",
+        "C": "May habang 60 km ang lugar na ito"
+      },
+      "answer": "B",
+      "image_description": "Square white sign with a red-ringed '60' and the word ZONE",
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-06",
+      "part": 1,
+      "number": 6,
+      "question": "Ano ang pinakamabigat na parusa sa pagmamaneho nang nakainom o nakadroga?",
+      "choices": {
+        "A": "6 na buwang suspendido ang lisensya",
+        "B": "1 taong suspendido ang lisensya",
+        "C": "Pang habambuhay na suspendido ang lisensiya"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-07",
+      "part": 1,
+      "number": 7,
+      "question": "Ayon sa R.A. 4136, ang Student-driver’s Permit ay maaaring ibigay sa mga may malusog na pangangatawan at pag-iisip at dapat ay hindi bababa sa edad na:",
+      "choices": {
+        "A": "16 na taong gulang",
+        "B": "18 na taong gulang",
+        "C": "20 na taong gulang"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-08",
+      "part": 1,
+      "number": 8,
+      "question": "Ang ibig sabihin ng dobleng puting putol-putol na linya sa daan ay:",
+      "choices": {
+        "A": "bawal na mag-overtake sa kaliwang parte",
+        "B": "bawal na mag-overtake sa kanang parte",
+        "C": "pwede kang mag-overtake sa kaliwa o sa kanan kapag walang panganib"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-09",
+      "part": 1,
+      "number": 9,
+      "question": "Ano ang kulay ng traffic light na nagsasabing GO o maaari ka nang umandar?",
+      "choices": {
+        "A": "Asul",
+        "B": "Berde",
+        "C": "Dilaw"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-10",
+      "part": 1,
+      "number": 10,
+      "question": "Ano ang dapat na haba ng saddle box o bag?",
+      "choices": {
+        "A": "Ang haba ay hindi dapat lalampas sa dulong bahagi ng likuran ng 6 ng pulgada",
+        "B": "Ang haba ay hindi dapat lalampas sa dulong bahagi ng likuran",
+        "C": "Ang haba ay hindi dapat lumampas sa upuan ng motorsiklo"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-11",
+      "part": 1,
+      "number": 11,
+      "question": "Ang busina ay para sa:",
+      "choices": {
+        "A": "pampagising",
+        "B": "ingay",
+        "C": "magbigay babala para makaiwas sa disgrasya"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-12",
+      "part": 1,
+      "number": 12,
+      "question": "Hindi ka maaring bumusina maliban na lamang kung:",
+      "choices": {
+        "A": "may mga umaandar na sasakyan na maaaring magdulot sa iyo ng kapahamakan",
+        "B": "kailangan mong agawin ang pansin ng traffic enforcer",
+        "C": "magbibigay ng senyales na ikaw ay paparating"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-13",
+      "part": 1,
+      "number": 13,
+      "question": "Ayon sa R.A. 10666, ang bata ay maaaring sumakay sa motorsiklo kung siya ay nakasuot ng standard protective helmet, komportableng naabot ng mga paa ang standard foot peg, at:",
+      "choices": {
+        "A": "nakakakapit ang bata sa rider’s seat handle",
+        "B": "nakakahawak sa balikat ng driver",
+        "C": "nakakayakap ng 360 degrees sa baywang ng driver"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-14",
+      "part": 1,
+      "number": 14,
+      "question": "Kapag ginagamit ang pangunahing batas sa bilis bilang gabay, ang pagpili ng bilis ay nakadepende sa:",
+      "choices": {
+        "A": "bilis ng sasakyan na minamaneho",
+        "B": "kasanayan ng driver",
+        "C": "lahat ng nabanggit"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-15",
+      "part": 1,
+      "number": 15,
+      "question": "Ano ang ibig sabihin ng ilaw trapiko na ito?",
+      "choices": {
+        "A": "Huminto bago dumating sa stop line",
+        "B": "Magpatuloy sa pagmamaneho kung walang sagabal",
+        "C": "Huminto kapag inatasan ng enforcer"
+      },
+      "answer": "A",
+      "image_description": "Traffic light with the red top light illuminated.",
+      "image_file": "road-signs/red-traffic-light-illuminated.v1.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
+    },
+    {
+      "id": "A-TL-1-16",
+      "part": 1,
+      "number": 16,
+      "question": "Kailan ka dapat magsignal kung ikaw ay liliko pakanan?",
+      "choices": {
+        "A": "Habang lumiliko",
+        "B": "Pagkatapos lumiko",
+        "C": "Bago lumiko"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-17",
+      "part": 1,
+      "number": 17,
+      "question": "Ang angkop na senyas kung liliko sa kaliwa ay:",
+      "choices": {
+        "A": "ang braso at kamay ay nakaunat pakaliwa",
+        "B": "ang kaliwang kamay ay nakaturo sa itaas",
+        "C": "kaliwang kamay na nakababa at nakaturo sa lupa"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-18",
+      "part": 1,
+      "number": 18,
+      "question": "Ang panuntunan sa Right-Of-Way ay nagbibigay ng:",
+      "choices": {
+        "A": "pangunahing karapatan bilang mga driver",
+        "B": "mga batas kapag nagbigay daan sa iba",
+        "C": "lahat ng nabanggit"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-19",
+      "part": 1,
+      "number": 19,
+      "question": "Alin sa mga sumusunod ang gawaing paglabag sa pavement markings?",
+      "choices": {
+        "A": "Pagbusina",
+        "B": "Biglaang pagbagal ng takbo habang naka-berdeng ilaw",
+        "C": "Paghinto at pagbaba ng mga pasahero sa tawiran ng tao"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-20",
+      "part": 1,
+      "number": 20,
+      "question": "Ang aksyon na ito ay maaaring magdulot sa iyo na mapasagadsad at mawalan ng kontrol kapag gumawa ka ng biglaang paglipat lalo na sa basa at posibleng madulas na kalsada:",
+      "choices": {
+        "A": "hindi tamang pagpepreno",
+        "B": "lumilikong mabagal",
+        "C": "akselerasyong napakabagal"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-21",
+      "part": 1,
+      "number": 21,
+      "question": "Sa krus na daan walang mga babala o marka sa kalsada. May dalawang sasakyan na paparating, alin ang mas may prayoridad?",
+      "choices": {
+        "A": "Ang mas mabilis na sasakyan",
+        "B": "Ang sasakyan na may mas maluwag na daan",
+        "C": "Wala"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-22",
+      "part": 1,
+      "number": 22,
+      "question": "Alin sa mga traffic light ang nagsasabi sa iyong maghanda sa paghinto?",
+      "choices": {
+        "A": "Dilaw",
+        "B": "Berde",
+        "C": "Pula"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-23",
+      "part": 1,
+      "number": 23,
+      "question": "Kapag papalapit sa isang crosswalk o linya ng taong naglalakad, dapat kang:",
+      "choices": {
+        "A": "bumusina nang huminto sa pagtawid ang taong naglalakad",
+        "B": "huminto at maghintay sa taong naglalakad",
+        "C": "bilisan ang iyong bilis"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-24",
+      "part": 1,
+      "number": 24,
+      "question": "Ano ang dapat mong gawin kung nais mong bagalan ang takbo o huminto?",
+      "choices": {
+        "A": "Bumusina para magsenyas",
+        "B": "Tapakan ng bahagya ang preno upang umilaw ang brake light",
+        "C": "Manatili sa iyong lane at saka huminto"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-25",
+      "part": 1,
+      "number": 25,
+      "question": "Kung ito ang plaka ng iyong sasakyan, kailan mo dapat i-renew ang rehistro upang maiwasan ang multa?",
+      "choices": {
+        "A": "Hanggang ika-19 na araw ng ikalawang buwan ng taon",
+        "B": "Hanggang ika-9 na araw ng ikalawang buwan ng taon",
+        "C": "Hanggang sa huling linggo ng ika-apat na buwan ng taon"
+      },
+      "answer": "C",
+      "image_description": "License plate reading 'BNY 104' with 'NCR' below",
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-26",
+      "part": 1,
+      "number": 26,
+      "question": "Ayon sa batas, ano ang dapat mong gawin sa sandaling makarating sa isang interseksyon na may senyas na huminto?",
+      "choices": {
+        "A": "Bagalan ang takbo at dumiretso kung ligtas na itong gawin",
+        "B": "Magbigay ng daan kung kinakailangan sa mga paparating na sasakyang nanggagaling sa kaliwa na kakanan",
+        "C": "Huminto at dumiretso kung ligtas na itong gawin"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-27",
+      "part": 1,
+      "number": 27,
+      "question": "Ano ang nararapat mong gawin kung ikaw ay papasok sa lugar na maraming ginagawang kalsada na pansamantalang ipinagbabawal ang pag-overtake?",
+      "choices": {
+        "A": "Sundin lamang ang senyas kung rush hour",
+        "B": "Sundin ang senyas ayon sa nakasulat",
+        "C": "Sundin lamang kung ang traffic enforcer ay nakaduty"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-28",
+      "part": 1,
+      "number": 28,
+      "question": "Upang makatulong sa pagbawas ng polusyon sa hangin, ano ang dapat mong gawin sa iyong preno?",
+      "choices": {
+        "A": "Pumreno nang maayos",
+        "B": "Pumreno nang madalas",
+        "C": "Pumreno nang biglaan"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-29",
+      "part": 1,
+      "number": 29,
+      "question": "Ano ang gagawin mo kung ikaw ay paparating sa interseksyon at ang ilaw pantrapiko ay naging dilaw mula sa kulay na berde?",
+      "choices": {
+        "A": "Magpatuloy sa iyong kasalukuyang bilis",
+        "B": "Tumigil kahit na nasa interseksyon",
+        "C": "Tumigil bago ang interseksyon o bago ang linya sa paghinto"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-30",
+      "part": 1,
+      "number": 30,
+      "question": "Ano ang ibig sabihin ng parisukat o parihabang traffic sign na may asul o putting ilaw?",
+      "choices": {
+        "A": "Nagbibigay direksyon",
+        "B": "Warning sign",
+        "C": "tandang nagbibigay-kaalaman (Informative sign)"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-31",
+      "part": 1,
+      "number": 31,
+      "question": "Habang nagmamaneho gusto mong lumiko pakaliwa sa minor na kalsada. Paano ang gagawin mo?",
+      "choices": {
+        "A": "Manatili sa gitna ng daan",
+        "B": "Magmabilis na lumipat",
+        "C": "Huwag magmadali at ayusin lamang ang paglipat"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-32",
+      "part": 1,
+      "number": 32,
+      "question": "Ayon sa R.A. 10666, alin sa mga sumusunod ang nagbabawal sa driver na mag-angkas ng bata?",
+      "choices": {
+        "A": "Kung ang itinakdang bilis ay higit sa 40 km/oras",
+        "B": "Kung ang itinakdang bilis ay higit sa 50 km/oras",
+        "C": "Kung ang itinakdang bilis ay higit sa 60 km/oras"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-33",
+      "part": 1,
+      "number": 33,
+      "question": "Ano ang nararapat mong gawin kung nakasabay mo ang sasakyang pangkagipitan gaya ng ambulansya, fire truck, sasakyan ng pulis sa kalsada na sumisirena?",
+      "choices": {
+        "A": "Huwag silang pansinin gayong hindi ka naman nakasasagabal sa kanilang trabaho",
+        "B": "Magbigay ng daan sa pamamagitan ng paglipat sa kaliwa o gilid na bahagi ng kalsada depende sa kalagayan",
+        "C": "Harangan ang dadaanan at huwag hayaang makadaan ito"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-34",
+      "part": 1,
+      "number": 34,
+      "question": "Ang bilis ng pagmamaneho mo sa gabi ay dapat nakadepende sa:",
+      "choices": {
+        "A": "pisikal at mental na kondisyon at husay ng driver",
+        "B": "kakayahan ng sasakyan at lagay ng panahon",
+        "C": "lahat ng sagot"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-35",
+      "part": 1,
+      "number": 35,
+      "question": "Ano ang ibig sabihin ng pavement marking na ito?",
+      "choices": {
+        "A": "Bawal mag-overtake",
+        "B": "Bawal huminto",
+        "C": "Gilid ng kalsada"
+      },
+      "answer": "C",
+      "image_description": "Photo of a road with a solid white edge line along the shoulder and a red arrow pointing at it",
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-36",
+      "part": 1,
+      "number": 36,
+      "question": "Kung kailangan mong magsuot ng salamin sa mata upang makakita nang malinaw, kailan mo dapat ito isuot kung ikaw ay magmamaneho?",
+      "choices": {
+        "A": "Sa hindi magandang panahon",
+        "B": "Sa gabi",
+        "C": "Sa lahat ng oras"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-37",
+      "part": 1,
+      "number": 37,
+      "question": "Paano ka naaapektuhan ng alak?",
+      "choices": {
+        "A": "Pinapabilis nito ang iyong mga reaksyon",
+        "B": "Pinapabuti nito ang iyong kondisyon",
+        "C": "Pinapababa nito ang iyong konsentrasyon"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-38",
+      "part": 1,
+      "number": 38,
+      "question": "Totoo ba na ang di kumikilos na pulang trapikong ilaw ay nangangahulugang dapat kang huminto hanggang ang sangandaan ay maging maaliwalas para magpatuloy?",
+      "choices": {
+        "A": "Totoo",
+        "B": "Hindi totoo",
+        "C": "Walang sagot"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-39",
+      "part": 1,
+      "number": 39,
+      "question": "Ang sasakyan ay nakaparada kapag:",
+      "choices": {
+        "A": "hindi gumagalaw ang sasakyan habang nagsasakay ng pasahero",
+        "B": "hindi gumagalaw ang sasakyan habang nagbababa ng pasahero",
+        "C": "ang sasakyan ay hindi gumagalaw habang patay ang makina"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-40",
+      "part": 1,
+      "number": 40,
+      "question": "Ano ang ibig sabihin ng isang paunang babala na may riles ng tren?",
+      "choices": {
+        "A": "Upang bigyan ng babala kaugnay ng bilis ng kanilang takbo",
+        "B": "Upang balaan ang mga motorista na hindi sila maaaring pumarada anumang oras",
+        "C": "Upang balaan ang mga motorista na may riles ng tren sa unahang bahagi ng kalsada"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-41",
+      "part": 1,
+      "number": 41,
+      "question": "Ang traffic signs na nagbibigay ng impormasyon tungkol sa mga batas at regulasyong pantrapiko na kung hindi papansinin ay ituturing na paglabag ay tinatawag na:",
+      "choices": {
+        "A": "regulatory signs",
+        "B": "warning signs",
+        "C": "informative signs"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-42",
+      "part": 1,
+      "number": 42,
+      "question": "Kailan mo dapat suriin ang lebel ng langis ng iyong makina?",
+      "choices": {
+        "A": "Kada 600 km",
+        "B": "Bago ang mahabang lakbayin",
+        "C": "Umagang umaga"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-43",
+      "part": 1,
+      "number": 43,
+      "question": "Ang mga mandato ng LTO ay magrehistro ng mga sasakyan na emission compliant at karapat-dapat na gamitin, magbigay kaayusan sa kalsada, at:",
+      "choices": {
+        "A": "panatilihin ang kalinisan sa kalsada",
+        "B": "bigyan ng lisensya ang mga dekalidad na driver",
+        "C": "gumawa ng patnubay na may kinalaman sa prangkisa ng mga sasakyang publiko"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-44",
+      "part": 1,
+      "number": 44,
+      "question": "Ano ang dapat mong gawin kung ang riles ng tren ay walang babala o warning devices?",
+      "choices": {
+        "A": "Bilisan ang takbo at tumawid nang mabilis subalit huwag kalimutang suotin ang helmet",
+        "B": "Huminto sa layong 15 talampakan sa riles ng tren, lumabas sa sasakyan, lumakad sa loob ng riles, at suriin kung maluwag ang trapiko",
+        "C": "Bagalan ang takbo, suriin ang kaliwa at kanang bahagi ng riles"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-45",
+      "part": 1,
+      "number": 45,
+      "question": "Ano ang ibig sabihin ng senyas na ito?",
+      "choices": {
+        "A": "Maaaring magparada sa mga araw na ipinakita",
+        "B": "Walang paradahan kahit kailan",
+        "C": "Walang paradahan mula Lunes hanggang Biyernes"
+      },
+      "answer": "C",
+      "image_description": "White sign with a red-crossed 'P' symbol and the text 'ANYTIME Mon-Fri' with a double-headed arrow",
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-46",
+      "part": 1,
+      "number": 46,
+      "question": "Ang paggamit ng mobile phone habang nagmamaneho ay delikado at:",
+      "choices": {
+        "A": "ito ay labag sa batas at lahat ay saklaw sa batas",
+        "B": "ito ay labag sa batas maliban na lamang kung ginagamitan ng hands free device",
+        "C": "maaari kung nakahinto ang sasakyan dahil sa traffic light sa interseksyon"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-47",
+      "part": 1,
+      "number": 47,
+      "question": "Kung higit sa isang driver ang dumating sa four-way stop, sino sa kanila ang may karapatan sa daan?",
+      "choices": {
+        "A": "Ang driver na unang dumating ang siyang unang dapat na umandar",
+        "B": "Ang driver na huling dumating ang siyang unang dapat na umandar",
+        "C": "Ang driver ng higit na malaking sasakyan ang siyang unang dapat na umandar"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-48",
+      "part": 1,
+      "number": 48,
+      "question": "Ang panglikong signal na ilaw ay dapat gamitin kapag:",
+      "choices": {
+        "A": "nagmamaneho ng maayos",
+        "B": "ipaparating ang iyong intensyon sa mga driver na nasa paligid mo",
+        "C": "dapat kang bigyan ng daan"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-49",
+      "part": 1,
+      "number": 49,
+      "question": "Ang pagmamaneho ng higit na mabilis sa itinakdang bilis ay:",
+      "choices": {
+        "A": "pinapayagan lamang kung mag-o-overtake sa isa pang sasakyan",
+        "B": "pinapayagan lamang kung ang ibang sasakyan ay magpapatakbo ng higit na mabilis sa itinakdang bilis",
+        "C": "ito ay ipinagbabawal ng batas maliban na lamang kung may emergency"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-50",
+      "part": 1,
+      "number": 50,
+      "question": "Ang traffic sign na ito ay nagsasabing “magbigay ng karapatan sa daan”:",
+      "choices": {
+        "A": "baligtad na tatsulok",
+        "B": "patayong tatsulok",
+        "C": "hugis parihaba na may pulang border"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-51",
+      "part": 1,
+      "number": 51,
+      "question": "Ang traffic sign na “No Parking” ay nangangahulugan na:",
+      "choices": {
+        "A": "maaaring pumarada sa pasubaling ang minamaneho mo ay pribadong sasakyan",
+        "B": "hindi pwedeng huminto nang sandali kung hindi ay huhulihin dahil sa pagwawalang-halaga sa traffic sign",
+        "C": "maaaring huminto sandali upang magsakay o magbaba ng mga paninda o pasahero at hindi dapat na nakakasagabal"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-52",
+      "part": 1,
+      "number": 52,
+      "question": "Alin sa mga nabanggit ang hindi nililimitahan ang bilis ng takbo?",
+      "choices": {
+        "A": "Mga driver na umiiwas mahuli",
+        "B": "Mga doktor o kanilang driver na tutugon sa emergency",
+        "C": "Mga driver ng matataas na opisyal ng gobyerno"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-53",
+      "part": 1,
+      "number": 53,
+      "question": "Hindi ka dapat gumamit ng mobile phone habang nagmamaneho ng motorsiklo dahil:",
+      "choices": {
+        "A": "mahina ang sagap ng mobile phone kung bukas ang makina ng motorsiklo",
+        "B": "maaapektuhan nito ang electronic system ng iyong sasakyan",
+        "C": "ito ay ipinagbabawal ng batas at nakakasagabal ito sa iyong atensyon habang nagmamaneho"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-54",
+      "part": 1,
+      "number": 54,
+      "question": "Ano ang ibig sabihin ng dilaw na ilaw pantrapiko na kumukurap-kurap?",
+      "choices": {
+        "A": "Bagalan ang takbo at magpatuloy kung walang panganib",
+        "B": "Hintayin hanggang maging berde ang ilaw",
+        "C": "Huminto at hintayin ang pulang ilaw"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-55",
+      "part": 1,
+      "number": 55,
+      "question": "Saan mo makikita ang senyas trapiko na ito?",
+      "choices": {
+        "A": "Sa dulo ng kalsada",
+        "B": "Sa palaruan",
+        "C": "Sa pook tawiran ng paaralan"
+      },
+      "answer": "C",
+      "image_description": "Yellow-green circle with black border showing two walking pedestrians (a child and an adult)",
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-56",
+      "part": 1,
+      "number": 56,
+      "question": "Sa mga rotonda, alin sa mga sumusunod na mga sasakyan ang may-roong Right-Of-Way?",
+      "choices": {
+        "A": "Ang sasakyan na nakaharap sa berdeng ilaw",
+        "B": "Mga sasakyan na papasok palang",
+        "C": "Mga sasakyan na nasa rotonda"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-57",
+      "part": 1,
+      "number": 57,
+      "question": "May biglang tumawid sa kalsada nang aandar kana. Ano ang gagawin mo?",
+      "choices": {
+        "A": "Bumusina ng isang beses at hayaang tumawid ang tao",
+        "B": "Maghintay hanggang sa makatawid ang tao",
+        "C": "Paatrasin ang taong tumatawid"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-58",
+      "part": 1,
+      "number": 58,
+      "question": "Ang paglipat ng linya sa sangandaan ay:",
+      "choices": {
+        "A": "napakaligtas",
+        "B": "ligtas",
+        "C": "hindi ligtas"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-59",
+      "part": 1,
+      "number": 59,
+      "question": "Ano ang dapat na kulay ng blinkers para sa mga mahahabang sasakyang mababagal ang takbo?",
+      "choices": {
+        "A": "Asul",
+        "B": "Dilaw",
+        "C": "Pula"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-1-60",
+      "part": 1,
+      "number": 60,
+      "question": "Pinapahintulutang pumarada ang isang sasakyan kung:",
+      "choices": {
+        "A": "lampas 4 na metro sa boka-insendiyo o fire hydrant",
+        "B": "sa loob ng 3 metro ng interseksyon ng mga linyang kurbada",
+        "C": "sa loob ng interseksyon"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-01",
+      "part": 2,
+      "number": 1,
+      "question": "Kailan mo dapat tingnan ang lebel ng langis ng makina ng sasakyan?",
+      "choices": {
+        "A": "Kapag mainit ang makina",
+        "B": "Kapag umaandar ang makina",
+        "C": "Kapag malamig na ang makina"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-02",
+      "part": 2,
+      "number": 2,
+      "question": "Ano ang pinakamainam na paraan sa pagbibigay ng karapatang dumaan?",
+      "choices": {
+        "A": "Pagbibigay ng daan",
+        "B": "Pagpapabilis ng pag-andar",
+        "C": "Ang unang dumating ang unang pagbibigyan"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-03",
+      "part": 2,
+      "number": 3,
+      "question": "Ano ang magiging resulta ng hindi pagpatay ng signal light matapos lumiko mula sa interseksyon?",
+      "choices": {
+        "A": "Makakapagpapalito sa lahat ng mga nasa daan",
+        "B": "Makakapagpapalito sa lahat ng mga motorist",
+        "C": "Makakapagpapalito sa mga tagapagpatupad ng batas pantrapiko"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-04",
+      "part": 2,
+      "number": 4,
+      "question": "Anong senyas pantrapiko na kung babalewalain ay may kaakibat na parusa?",
+      "choices": {
+        "A": "Regulatory signs",
+        "B": "Warning signs",
+        "C": "Informative signs"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-05",
+      "part": 2,
+      "number": 5,
+      "question": "Ano ang kailangan mong gawin kung masundan mo ang truck na may ganitong kumukurap-kurap na senyas sa kaniyang likuran?",
+      "choices": {
+        "A": "Magnaheho papalayo sa truck",
+        "B": "Dumaan sa kanang linya",
+        "C": "Dumaan sa kaliwang linya"
+      },
+      "answer": "C",
+      "image_description": "Yellow square sign with two orange flashing lights and a blue circle containing a white arrow pointing down-left",
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-06",
+      "part": 2,
+      "number": 6,
+      "question": "Ano ang dapat gawin kapag nagmamaneho sa highway na may maraming lubak?",
+      "choices": {
+        "A": "Bilisan ang takbo",
+        "B": "Bagalan ang takbo",
+        "C": "Palaging lumipat ng daan o lane"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-07",
+      "part": 2,
+      "number": 7,
+      "question": "Hindi maaaring pumarada o huminto ang driver sa tabi ng kalsada na may nakasulat na “Stop” sign kung ito ay sakop ng:",
+      "choices": {
+        "A": "3 metro",
+        "B": "5 metro",
+        "C": "6 metro"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-08",
+      "part": 2,
+      "number": 8,
+      "question": "Ano ang isinasaad sa batas na dapat mo sundin kapag papalapit sa isang interseksyon na may isang stop sign?",
+      "choices": {
+        "A": "Magbigay ng daan kung kinakailangan sa mga sasakyan papalapit mula kaliwa hanggang kanan",
+        "B": "Itigil at magpatuloy kapag ligtas na gawin ito",
+        "C": "Pabagalin ang sasakyan at magpatuloy kapag ligtas na gawin ito"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-09",
+      "part": 2,
+      "number": 9,
+      "question": "Ano ang gagawin mo kung ikaw ay dumating sa interseksyon na may sirang mga signal pantrapiko?",
+      "choices": {
+        "A": "Ipagpalagay na ang interseksyon ay nakasenyas ng “Hinto” sa lahat ng direksyon",
+        "B": "Bilisan ang takbo",
+        "C": "Bagalan ang takbo at hintayin ang traffic enforcer"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-10",
+      "part": 2,
+      "number": 10,
+      "question": "Ano ang pinakamabuting gawin kung ikaw ay inimbitahan sa hapunan at alam mong ikaw ay magmamaneho pauwi?",
+      "choices": {
+        "A": "Kumain ng mainit na pagkain at uminom ng alak",
+        "B": "Iwasang paghalu-haluin ang mga alak na iniinom",
+        "C": "Huwag uminom ng anumang alak"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-11",
+      "part": 2,
+      "number": 11,
+      "question": "Kapag ang paglabag sa R.A. No. 10666 sa Safety Children Aboard Motorcycle ay nagresulta ng kamatayan o pinsala, ano ang ipapataw na parusa sa motorcycle rider o operator nito?",
+      "choices": {
+        "A": "Isang (1) taon ng pagkakakulong na walang ibibigay na pagkiling ayon sa Revised Penal Code 1",
+        "B": "Anim (6) na buwan ng pagkakakulong",
+        "C": "Limang (5) buwan ng pagkakakulong"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-12",
+      "part": 2,
+      "number": 12,
+      "question": "Ayon sa R.A. No. 4136, anong bahagi ng sasakyan ang ipinagbabawal na putulin o tanggalin?",
+      "choices": {
+        "A": "Kable ng preno",
+        "B": "Accelerator cable",
+        "C": "Muffler"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-13",
+      "part": 2,
+      "number": 13,
+      "question": "Kung walang mga pananda sa daan o pavement markings, ikaw ay nararapat magmaneho:",
+      "choices": {
+        "A": "malapit sa kanang bahagi ng kalsada",
+        "B": "kahit saang bahagi ng kalsada",
+        "C": "sa gitna ng kalsada"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-14",
+      "part": 2,
+      "number": 14,
+      "question": "Saan mo makikita ang senyas trapiko na ito?",
+      "choices": {
+        "A": "Bago makarating sa tulay",
+        "B": "Bago magpalit ng linya",
+        "C": "Sa haligi ng tulay tawiran"
+      },
+      "answer": "C",
+      "image_description": "Vertical black-and-white chevron (upward arrow) stripe pattern",
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-15",
+      "part": 2,
+      "number": 15,
+      "question": "Ano ang ibig sabihin ng ilaw trapiko na ito?",
+      "choices": {
+        "A": "Humanda sa paghinto",
+        "B": "Huminto kapag nagpalit ng pula",
+        "C": "Huminto kung kinakailangan"
+      },
+      "answer": "A",
+      "image_description": "Traffic light with the yellow middle light illuminated.",
+      "image_file": "road-signs/yellow-traffic-light-illuminated.v1.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
+    },
+    {
+      "id": "A-TL-2-16",
+      "part": 2,
+      "number": 16,
+      "question": "Sakay ng manual clutch backbone na motorsiklo, may asong biglang tumawid sa iyong daan. Aling paa ang dapat mong gamitin upang matamo ang maksimum na preno upang hindi masagasaan ang aso?",
+      "choices": {
+        "A": "Kaliwa",
+        "B": "Kanan",
+        "C": "Pareho"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-17",
+      "part": 2,
+      "number": 17,
+      "question": "Ano ang maksimum na parusa para sa paulit-ulit na paglabag sa R.A. No. 10666 o Children’s Safety on Motorcycle Act?",
+      "choices": {
+        "A": "Pagkabilanggo ng anim (6) na taon",
+        "B": "Multang P50,000",
+        "C": "Pagbawi ng driver’s license"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-18",
+      "part": 2,
+      "number": 18,
+      "question": "Aling lane ang dapat mong piliin matapos kang lumiko sa pakanan mula sa interseksyon patungong one-way street?",
+      "choices": {
+        "A": "Manatili sa pinakakanan na lane",
+        "B": "Manatili sa pinakaloob na lane",
+        "C": "Manatili sa gitna ng kalsada"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-19",
+      "part": 2,
+      "number": 19,
+      "question": "Ano ang maksimum na sukat ng pinasadyang top box ng motorsiklo?",
+      "choices": {
+        "A": "3ft x 3ft x 3ft",
+        "B": "2ft x 2ft x 2ft",
+        "C": "1.5ft x 1.5ft x 1.5ft"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-20",
+      "part": 2,
+      "number": 20,
+      "question": "Saan mo nararapat iposisyon ang iyong sasakyan kung ikaw ay nagpaplanong lumiko pakaliwa sa isang maliit na kalsada?",
+      "choices": {
+        "A": "Sa gitna ng kalsada",
+        "B": "Sa pinakakanang bahagi ng kalsada",
+        "C": "Sa pinakakaliwang bahagi ng kalsada"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-21",
+      "part": 2,
+      "number": 21,
+      "question": "Ang yellow box pavement marking ay ipinipinta sa loob ng interseksyon na walang sasakyan ang:",
+      "choices": {
+        "A": "pinahihintulutang dumaan",
+        "B": "pinahihintulutang bumusina",
+        "C": "pinahihintulutang huminto"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-22",
+      "part": 2,
+      "number": 22,
+      "question": "Lumapit ka sa isang interseksyon na may isang hanay ng mga signal ng trapiko. Ang mga signal ay blanko. Ano ang dapat mong gawin?",
+      "choices": {
+        "A": "Ituring ang mga interseksyon na mayroon pa rin mga palatandaan ng STOP sa lahat ng direksyon",
+        "B": "Huminto sa interseksyon na parang mayroon kang isang pulang ilaw",
+        "C": "Pabagalin at maghanda upang magbigay daan sa anumang trapiko sa unahan"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-23",
+      "part": 2,
+      "number": 23,
+      "question": "Maaari ka bang manatili sa loob ng interseksyon?",
+      "choices": {
+        "A": "Kung ang ilaw pantrapiko ay kulay pula",
+        "B": "Kung ikaw ay nakatigil",
+        "C": "Hindi maaari, ang interseksyon ay nararapat na maluwag sa lahat ng oras"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-24",
+      "part": 2,
+      "number": 24,
+      "question": "Ang asul na traffic sign ay may nakasulat na “60 km/oras”. Ano ang gagawin mo?",
+      "choices": {
+        "A": "Magmaneho sa maksimum na bilis na 60 km/oras",
+        "B": "Magmaneho sa minimum na bilis na 60 km/oras",
+        "C": "Magmaneho nang 60 minuto kada kilometro"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-25",
+      "part": 2,
+      "number": 25,
+      "question": "Nagmaneho ka hanggang sa isang interseksyon at nakita mo ang senyas na ito. Ano ang dapat mong gawin?",
+      "choices": {
+        "A": "Mapanatili ang bilis dahil ang lahat ng trapiko sa unahan ay dapat magbigay sa iyo",
+        "B": "Dumating sa isang kumpletong paghinto at magpatuloy pagkatapos ng pagbibigay sa anumang mga naglalakad at trapiko",
+        "C": "Pabagalin at maghanda na magbigay sa anumang mga naglalakad at trapiko sa unahan"
+      },
+      "answer": "C",
+      "image_description": "Inverted triangle Give Way sign with a red border and white center.",
+      "image_file": "road-signs/give-way-sign-optimized.v1.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
+    },
+    {
+      "id": "A-TL-2-26",
+      "part": 2,
+      "number": 26,
+      "question": "Saan hindi maaaring magparada ng sasakyan?",
+      "choices": {
+        "A": "7 metro mula sa interseksyon",
+        "B": "6 metro mula sa interseksyon",
+        "C": "8 metro mula sa interseksyon"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-27",
+      "part": 2,
+      "number": 27,
+      "question": "Ano ang dapat mong gawin sa kumikislap na dilaw na trapikong ilaw?",
+      "choices": {
+        "A": "Ang signal na ito ay nagsasabi na hindi ka makakaliko sa sangandaan, kaya dumiretso ka lang",
+        "B": "Magmaneho ng maingat, para itong “Give Way” Sign",
+        "C": "Huminto, magbigay daan at magpatuloy kapag ligtas"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-28",
+      "part": 2,
+      "number": 28,
+      "question": "Kapag ang driver ay nakalabag ng pangatlong ulit sa R.A. No. 10666 sa Safety Children Aboard Motorcycle, ang kanyang lisensya ay masususpinde ng gaano katagal?",
+      "choices": {
+        "A": "1 taon",
+        "B": "Pagkatanggal (Habang buhay)",
+        "C": "1 buwan"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-29",
+      "part": 2,
+      "number": 29,
+      "question": "Mas delikado na lumiko sa kaliwa kesa lumiko sa kanan dahil:",
+      "choices": {
+        "A": "ang kalsada ay mas madaming linya",
+        "B": "mas mabilis ang mga sasakyan mula sa kaliwa",
+        "C": "kailangan mong maging maingat sa mga sasakyan galing sa kaliwa o kanan na parte ng daan"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-30",
+      "part": 2,
+      "number": 30,
+      "question": "Paano mo maiiwasan ang maaksayang paggamit ng gasolina?",
+      "choices": {
+        "A": "Punuin ng gasolina ang saddle at top box",
+        "B": "Bihira lamang na patingnan ang kondisyon ng sasakyan",
+        "C": "Napapatingnan nang wasto at napapanatili ang kondisyon ng sasakyan"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-31",
+      "part": 2,
+      "number": 31,
+      "question": "Ano ang dapat gawin ng isang driver kung siya ay dadaan sa isang kalye na maraming tao na tumatawid?",
+      "choices": {
+        "A": "Bagalan ang takbo, maging alerto, o maingat at tingnan kung ligtas ang pagdaan",
+        "B": "Magpatuloy sa normal na bilis ng takbo",
+        "C": "Bumusina at pailawin ang mga head light"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-32",
+      "part": 2,
+      "number": 32,
+      "question": "Ano ang dapat mong gawin kung pinapatakbo ka ng pulis pantrapiko kahit na pula na ang traffic light o senyas na nagpapahinto?",
+      "choices": {
+        "A": "Hindi pa dapat sumunod sapagkat kung susunod ka ay huhulihin ka",
+        "B": "Dapat kang sumunod",
+        "C": "Hindi mo dapat pansinin ang pulis pantrapiko at hintayin ang traffic light na berde"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-33",
+      "part": 2,
+      "number": 33,
+      "question": "Sino ang responsable para siguraduhing hindi sobra sa dami ang nakasakay ng sasakyan?",
+      "choices": {
+        "A": "Ang driver ng sasakyan",
+        "B": "Ang nagpapasakay sa sasakyan",
+        "C": "Ang may-ari ng sasakyan"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-34",
+      "part": 2,
+      "number": 34,
+      "question": "Upang makapagmaneho sa kalsada, kinakailangang nakahanda ang mga ganitong dokumento:",
+      "choices": {
+        "A": "lisensya at rehistro ng sasakyan ng driver",
+        "B": "valid na lisensya ng driver, sertipiko ng pagrehistro, at kasalukuyang opisyal na resibo ng sasakyan",
+        "C": "sertipiko ng public convenience"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-35",
+      "part": 2,
+      "number": 35,
+      "question": "Ano ang ibig sabihin ng senyas trapiko na ito?",
+      "choices": {
+        "A": "Bawal pumasok ang mga sasakyang 30 taon ang edad",
+        "B": "Pinakamababang itinakdang bilis",
+        "C": "Katapusan ng pinakamataas na itinakdang bilis"
+      },
+      "answer": "C",
+      "image_description": "White rectangular sign showing END above a red-ringed 60 speed limit.",
+      "image_file": "road-signs/end-speed-60.v1.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
+    },
+    {
+      "id": "A-TL-2-36",
+      "part": 2,
+      "number": 36,
+      "question": "Maiiwasan at mababawasan ang mga aksidente sa kalsada kung:",
+      "choices": {
+        "A": "hindi binabale-wala ng mga driver ang mga senyas pantrapiko na naroroon sa mga partikular na lugar",
+        "B": "ganap na binabale-wala ng mga driver ang mga senyas pantrapiko na naroon sa mga partikular na lugar",
+        "C": "hindi pinapansin ng mga driver ang mga senyas pantrapiko sa mga partikular na lugar"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-37",
+      "part": 2,
+      "number": 37,
+      "question": "Bakit may mga nakalagay na rumble strips sa mga kalsada?",
+      "choices": {
+        "A": "Upang matulungan kang mapanatili ang tamang distansya",
+        "B": "Upang matulungan kang pumili ng tamang lane",
+        "C": "Upang matawag ang iyong kamalayan sa bilis ng iyong takbo"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-38",
+      "part": 2,
+      "number": 38,
+      "question": "Sa aling mga sitwasyong maaaring gamitin ang telepono habang nagmamaneho ng sasakyan?",
+      "choices": {
+        "A": "Kung ito ay isang mahalagang tawag",
+        "B": "Kung magaan ang trapiko",
+        "C": "Wala sa itaas"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-39",
+      "part": 2,
+      "number": 39,
+      "question": "Ang taong may kapansanan ay maaaring magkaroon ng lisensya sa pagmamaneho kung:",
+      "choices": {
+        "A": "nakasulat sa lisensiya ang kaniyang karamdaman",
+        "B": "nakasulat sa student permit ang kaniyang karamdaman",
+        "C": "may kasamang kwalipikadong nagtuturo"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-40",
+      "part": 2,
+      "number": 40,
+      "question": "Ano ang maksimum at pinahihintulutang lapad ng saddle box o bag?",
+      "choices": {
+        "A": "14 na pulgada mula sa magkabilang gilid",
+        "B": "16 na pulgada mula sa magkabilang gilid",
+        "C": "18 na pulgada mula sa magkabilang gilid"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-41",
+      "part": 2,
+      "number": 41,
+      "question": "Ang U-turn ay ginagamit upang lumipat sa kabilang direksyon. Alin sa mga sumusunod ang hindi pinahihintulutan?",
+      "choices": {
+        "A": "Pag U-turn sa pandalawahang daanan na hinahati ng putol-putol na puting linya",
+        "B": "Pag U-turn ayon sa patnubay ng traffic enforcer",
+        "C": "Pag U-turn sa lane na may dobleng buong guhit na dilaw"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-42",
+      "part": 2,
+      "number": 42,
+      "question": "Pwede kang mag-overtake kapag ang highway ay may dalawang linya ng:",
+      "choices": {
+        "A": "hiwa-hiwalay na puting linya",
+        "B": "puting linyang tuloy-tuloy",
+        "C": "dilaw na linyang tuloy-tuloy"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-43",
+      "part": 2,
+      "number": 43,
+      "question": "Higit na mapanganib lumiko sa kaliwa kaysa sa kanan dahil:",
+      "choices": {
+        "A": "higit na maraming daanan o lane ang kalsada",
+        "B": "ang sasakyang galing sa kabilang direksyon ay higit na mabilis",
+        "C": "higit na maraming nagtitinda sa kanang bahagi ng kalsada"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-44",
+      "part": 2,
+      "number": 44,
+      "question": "Ang pangunahing layunin ng pagtingin sa harapan habang nagmamaneho ay:",
+      "choices": {
+        "A": "upang tingnan kung may mga traffic enforcers",
+        "B": "upang tingnan ang daloy ng trapiko sa unahan at mga pagbabago sa kondisyon ng daan",
+        "C": "upang tingnan kung may aksidente"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-45",
+      "part": 2,
+      "number": 45,
+      "question": "Alin sa mga sumusunod ang nakalarawan:",
+      "choices": {
+        "A": "madulas na kalsada",
+        "B": "baku-bakong kalsada",
+        "C": "matarik na kalsada"
+      },
+      "answer": "B",
+      "image_description": "Red-bordered warning triangle showing an uneven, bumpy road.",
+      "image_file": "road-signs/warning-bumpy-road.v1.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
+    },
+    {
+      "id": "A-TL-2-46",
+      "part": 2,
+      "number": 46,
+      "question": "Dumating ka sa krus na daan, at gusto mong lumiko sa kaliwa at mayroon kang berdeng arrow na ilaw. Makakatuloy kaba?",
+      "choices": {
+        "A": "Oo, makakaliko ka dahil walang ibang sasakyan ang pwedeng pumasok sa sangandaan",
+        "B": "Hindi, hindi ka makakaliko maliban na lang kung mayroon kang green left pointing arrow",
+        "C": "Oo, makakaliko ka sa kaliwa ngunit kailangan mo pa ring magbigay daan sa taong naglalakad at trapiko"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-47",
+      "part": 2,
+      "number": 47,
+      "question": "Paano mo itinatapon ang langis ng makina ng motorsiklo na gamit na?",
+      "choices": {
+        "A": "Itapon ito nang maayos sa pamamagitan ng pagbuhos nito sa sahig",
+        "B": "Itapon ito nang maayos sa pamamagitan ng pagdala sa mga “oil change facilities”",
+        "C": "Itapon ito nang maayos sa pamamagitan ng paglagay nito sa iyong basurahan"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-48",
+      "part": 2,
+      "number": 48,
+      "question": "Bilang isang driver, ikaw ay higit na makapagdudulot ng pinsala sa kapaligiran sa pamamagitan ng:",
+      "choices": {
+        "A": "pagpapatakbo ng matulin",
+        "B": "pumili ng sasakyan na matipid sa gasolina",
+        "C": "regular na pagpapatingin at pagmamantene ng iyong sasakyan"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-49",
+      "part": 2,
+      "number": 49,
+      "question": "Kung kakaliwa, saan dapat nakaposisyon ang iyong motorsiklo?",
+      "choices": {
+        "A": "Sa pinakamalapit na kurbada ng highway",
+        "B": "Sa pinakamalapit sa gitna ng highway",
+        "C": "Sa pinakamalapit sa gilid na linya ng highway"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-50",
+      "part": 2,
+      "number": 50,
+      "question": "Sa gabi nakita mo may taong naglalakad na nakasuot ng nagrerepleksyon na damit at may dalang matingkad na pulang ilaw. Ano ang ibig sabihin nito?",
+      "choices": {
+        "A": "Papalapit ka sa accident black spot",
+        "B": "Papalapit ka sa ginagawang kalsada",
+        "C": "Papalapit ka sa organisadong paglalakad"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-51",
+      "part": 2,
+      "number": 51,
+      "question": "Habang nagmamaneho ay may ginagawang daan. May pansamantala na pinakamataas na limitasyong bilis na karatula, ano ang gagawin mo?",
+      "choices": {
+        "A": "Sumunod",
+        "B": "Hindi susunod",
+        "C": "Sumunod lang kapag makitid ang daan"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-52",
+      "part": 2,
+      "number": 52,
+      "question": "Magkano ang parusa para sa pangalawang opensa ng R.A. No. 10666 Children’s Safety on Motorcycle Act of 2015?",
+      "choices": {
+        "A": "PHP 1,000",
+        "B": "PHP 5,000",
+        "C": "PHP 7,000"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-53",
+      "part": 2,
+      "number": 53,
+      "question": "Kung ikaw ay nasa ilalim ng impluwensya ng inuming nakakalasing habang nagmamaneho, malamang na ikaw ay:",
+      "choices": {
+        "A": "makakapagdesisyon ng mahusay",
+        "B": "makakapag-isip ng mas mahusay",
+        "C": "mabagal ang reaksyon"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-54",
+      "part": 2,
+      "number": 54,
+      "question": "Ang traffic light ay nagpalit mula sa berde pa dilaw habang pasangandaan ka. Ano ang dapat mong gawin?",
+      "choices": {
+        "A": "Magpatuloy lang sa iyong kasalukuyang bilis",
+        "B": "Huminto kahit na nasa sangandaan",
+        "C": "Huminto bago magsangandaan"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-55",
+      "part": 2,
+      "number": 55,
+      "question": "Ano ang ibig sabihin ng pavement marking na ito?",
+      "choices": {
+        "A": "Bawal pumarada",
+        "B": "Bawal mag-overtake ang trailer",
+        "C": "Linyang naghihiwalay sa magkasalubong na direksyon"
+      },
+      "answer": "C",
+      "image_description": "Diagram of a road with two solid center lines separating opposing traffic.",
+      "image_file": "road-signs/double-solid-center-line.v1.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
+    },
+    {
+      "id": "A-TL-2-56",
+      "part": 2,
+      "number": 56,
+      "question": "Kung liliko pakanan, nararapat na:",
+      "choices": {
+        "A": "bagalan ang takbo, manatili sa pinakalabas na bahagi ng daan, at mag-signal upang lumiko sa kanan",
+        "B": "manatili sa kaliwang daan ng kalsada at mag-signal upang lumiko sa kanan 15 metro bago lumiko",
+        "C": "manatili sa kanang daan ng kalsada at mag-signal upang lumiko sa kanan 30 metro bago lumiko"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-57",
+      "part": 2,
+      "number": 57,
+      "question": "Ang R.A. No. 10666 sa Safety Children Aboard Motorcycle na nagbabawal sa bata na sumakay sa mga pampublikong kalsada kung saan may mabigat na dami ng sasakyan, mayroong mataas na kakapalan ng mabilis na paglipat ng mga sasakyan kung saan ang limit:",
+      "choices": {
+        "A": "Ang paa ng sakay na bata ay komportableng naaabot ang karaniwang pedal ng motorsiklo",
+        "B": "Ang mga bisig ng bata ay umabot at nahahawakan ang baywang ng driver ng motorsiklo",
+        "C": "Isakay ang bata sa motorsiklo na ang mga paa ay hindi maabot ang pedal"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-58",
+      "part": 2,
+      "number": 58,
+      "question": "Maaari kang magmaneho sa pathway kung:",
+      "choices": {
+        "A": "kapag walang taong naglalakad ng malapit",
+        "B": "papasok sa isang pag-aari",
+        "C": "para maka-overtake sa mabagal na daloy ng trapiko"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-59",
+      "part": 2,
+      "number": 59,
+      "question": "Kapag nasa sangandaan at nakita ng driver na mula sa dilaw o yellow light signal ay nagpalit ito sa pula o red ay:",
+      "choices": {
+        "A": "magmamabagal ito para hayaan ang ibang sasakyan na magpatuloy",
+        "B": "hihinto ito sa daan",
+        "C": "magpapatuloy ito sa intersekyon kahit ang ilaw ay pula"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-2-60",
+      "part": 2,
+      "number": 60,
+      "question": "Alin ang tamang pagkakasunod-sunod ng traffic light?",
+      "choices": {
+        "A": "Pula – Berde; Dilaw – Berde; Berde – Pula",
+        "B": "Pula – Berde; Dilaw – Pula; Pula – Dilaw",
+        "C": "Pula – Berde; Berde – Dilaw; Dilaw – Pula"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-01",
+      "part": 3,
+      "number": 1,
+      "question": "Upang mabawasan ang pinsala ng iyong sasakyan sa kapaligiran na dapat mong:",
+      "choices": {
+        "A": "prumeno sa maayos na oras",
+        "B": "gumamit ng makitid na mga kalye",
+        "C": "gumamit ng mga busy na ruta"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-02",
+      "part": 3,
+      "number": 2,
+      "question": "Kailan legal na gamitin ang balikat ng kalsada para sa dumadaan na ibang sasakyan?",
+      "choices": {
+        "A": "Kapag ang sasakyan sa harap mo ay lumilikong pakanan",
+        "B": "Kapag ang sasakyan sa harap mo ay lumilikong pakaliwa",
+        "C": "Hindi ka pinahihintulutang dumaan gamit ang balikat ng kalsada"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-03",
+      "part": 3,
+      "number": 3,
+      "question": "Kapag may sakit, ang iyong kakayanan sa pagmamaneho ay maaaring maging hindi maayos. Dapat kang:",
+      "choices": {
+        "A": "uminom lamang ng kakaunting gamot",
+        "B": "makipagkita sa iyong doktor kada bago magmamaneho",
+        "C": "huwag magmaneho matapos uminom ng kahit anong gamot"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-04",
+      "part": 3,
+      "number": 4,
+      "question": "Ang maramihang linya ng paglalakbay sa parehong direksyon ay nahahati ng anong kulay na linya sa daan?",
+      "choices": {
+        "A": "Pula",
+        "B": "Orange",
+        "C": "Puti"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-05",
+      "part": 3,
+      "number": 5,
+      "question": "Ano ang susunod pagkatapos ng ilaw na ito?",
+      "choices": {
+        "A": "Asul",
+        "B": "Berde",
+        "C": "Pula"
+      },
+      "answer": "C",
+      "image_description": "Traffic light with the yellow middle light illuminated.",
+      "image_file": "road-signs/yellow-traffic-light-illuminated.v1.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
+    },
+    {
+      "id": "A-TL-3-06",
+      "part": 3,
+      "number": 6,
+      "question": "Ang road rage ay marahas na galit sanhi ng stress at pagkabigo sa pagmamaneho ng sasakyang de-motor sa mahirap na kalagayan lalo na kung ang driver ay nakararanas ng:",
+      "choices": {
+        "A": "matinding trapik o gridlock",
+        "B": "kaligayahan at kagalingan",
+        "C": "maluwag na daloy ng mga sasakyan sa daan na karaniwang maraming dumadaang sasakyan"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-07",
+      "part": 3,
+      "number": 7,
+      "question": "Nais mong kumaliwa sa krosing na may berdeng ilaw na tumuturo pakaliwa. Maaari ka pa rin bang magpatuloy?",
+      "choices": {
+        "A": "Oo, maari kang lumiko pakaliwa",
+        "B": "Hindi ka maaring lumiko pakaliwa",
+        "C": "Hindi, maghintay hanggang sa maging dilaw ang ilaw pantrapiko"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-08",
+      "part": 3,
+      "number": 8,
+      "question": "Ang mga sumasakay sa motorsiklo ay dapat may pangangalaga at maingat. Dapat silang magsuot ng:",
+      "choices": {
+        "A": "mga helmet na pang-construction",
+        "B": "mga crash helmet",
+        "C": "sumbrero ng policeman o guwantes"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-09",
+      "part": 3,
+      "number": 9,
+      "question": "Kumpletuhin ang tamang pahayag: Hindi mo dapat gamitin ang busina kapag ang iyong sasakyan ay nakatigil:",
+      "choices": {
+        "A": "maliban kung ang isang gumagalaw na sasakyan ay maaaring maging sanhi ng panganib",
+        "B": "maliban kung ito ay ginagamit lamang nang saglit",
+        "C": "maliban sa pagbigay na senyales na nakarating ka na"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-10",
+      "part": 3,
+      "number": 10,
+      "question": "Sa anong pagkakataon hindi maaaring mag-overtake?",
+      "choices": {
+        "A": "Tuwing gabi",
+        "B": "Kung umuulan",
+        "C": "Sa blind curve"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-11",
+      "part": 3,
+      "number": 11,
+      "question": "Kapag lumiko mula sa isang interseksyon papunta sa one-way na kalye, alin ang linya na dapat mong piliin?",
+      "choices": {
+        "A": "Kapag lumiko sa kanan, manatili sa kanang linya",
+        "B": "Kapag lumiko pakanan, manatili sa pinakaloob na daan",
+        "C": "Kapag lumiko sa kanan, manatili sa kaliwang linya"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-12",
+      "part": 3,
+      "number": 12,
+      "question": "Ayon sa R.A. No. 10666 o Children’s Safety on Motorcycle Act, naaabot o nayayakap dapat ng batang angkas ang baywang ng driver, komportableng naitatapak ang paa sa foot peg, at:",
+      "choices": {
+        "A": "hindi dapat bababa sa limang (5) talampakan ang taas",
+        "B": "kinakailangang nakasuot ng standard protective helmet",
+        "C": "kinakailangang may pahintulot ng magulang"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-13",
+      "part": 3,
+      "number": 13,
+      "question": "Ilang araw dapat asikasuhin ang paglabag na batas trapiko sa LTO upang maiwasan ang pagkakasuspinde?",
+      "choices": {
+        "A": "Sa loob ng 15 araw",
+        "B": "Sa loob ng 10 araw",
+        "C": "Sa loob ng 30 araw"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-14",
+      "part": 3,
+      "number": 14,
+      "question": "Ang mga linya, simbolo, at mga salitang nakapinta sa kalsada ay tinatawag na:",
+      "choices": {
+        "A": "mga traffic signal",
+        "B": "pavement markings",
+        "C": "traffic hazards"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-15",
+      "part": 3,
+      "number": 15,
+      "question": "Alin sa mga sumusunod ang nakalarawan?",
+      "choices": {
+        "A": "Papasok sa sangandaan",
+        "B": "Sasanib sa trapiko pagpasok sa sangandaan",
+        "C": "Papasok sa sangandaan na may kalsada sa gilid"
+      },
+      "answer": "B",
+      "image_description": "Red-bordered warning triangle showing a main road with a side road joining from the right",
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-16",
+      "part": 3,
+      "number": 16,
+      "question": "Sino ang prayoridad sa interseksyon kung may dalawang sasakyan na dumating nang sabay sa 90º na posisyon?",
+      "choices": {
+        "A": "Ang sasakyang nasa kaliwa ang prayoridad",
+        "B": "May prayoridad ang higit na malaking sasakyan",
+        "C": "Ang sasakyang nasa kanan ang may prayoridad"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-17",
+      "part": 3,
+      "number": 17,
+      "question": "Pinahihintulutan ng Temporary Operator’s Permit (TOP) ang nahuling driver na nagmamaneho ng sasakyan sa loob ng hindi lalampas sa:",
+      "choices": {
+        "A": "72 oras",
+        "B": "1 linggo",
+        "C": "15 araw"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-18",
+      "part": 3,
+      "number": 18,
+      "question": "Ang mga karatula sa limitasyon ng bilis sa mga daan ay dapat ituro na:",
+      "choices": {
+        "A": "ang inirerekomenda na bilis sa pinakahindi maayos na kondisyon ng daan at panahon",
+        "B": "ang inirerekomenda na bilis sa pinakamaayos na kondisyon ng daan at panahon",
+        "C": "ang inirerekomenda na bilis sa kahit anong kondisyon ng daan at panahon"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-19",
+      "part": 3,
+      "number": 19,
+      "question": "Kapag lumiliko sa kanan, dapat mong:",
+      "choices": {
+        "A": "manatili sa iyong linya saka i-signal ang iyong pagliko sa kanan kahit 30 metro bago mo gawin ang pagliko",
+        "B": "manatili sa kaliwang linya ng daan saka i-signal ang iyong pagliko sa kanan kahit 15 metro bago gawin ang pagliko",
+        "C": "manatili sa kanang linya ng daan saka i-signal ang iyong pagliko sa kanan kahit 15 metro bago mo gawin ang pagliko"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-20",
+      "part": 3,
+      "number": 20,
+      "question": "Ano ang pinakamabuting gawin kung ikaw ay inaantok habang nagmamaneho?",
+      "choices": {
+        "A": "Buksan ang radyo nang napakalakas",
+        "B": "Magmaneho ng higit na mabilis",
+        "C": "Huminto sa tamang pahingahan at magpahinga"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-21",
+      "part": 3,
+      "number": 21,
+      "question": "Kapag papalapit sa kurbada o palikong bahagi ng highway, dapat:",
+      "choices": {
+        "A": "bagalan ang takbo bago lumiko",
+        "B": "bilisan ang takbo habang paliko",
+        "C": "biglang magpreno habang lumiliko"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-22",
+      "part": 3,
+      "number": 22,
+      "question": "Aksidente kang nakabangga ng taong naglalakad. Ano ang unang dapat mong gawin?",
+      "choices": {
+        "A": "Tulungan ang taong naglalakad",
+        "B": "Maghanap ng ligtas na lugar para pumarada",
+        "C": "Tumawag ng pulis"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-23",
+      "part": 3,
+      "number": 23,
+      "question": "Tama ba na ang mga direksyon na ibinibigay ng mga traffic enforcers ay naaayon sa traffic sign, traffic signal at pavement markings?",
+      "choices": {
+        "A": "Mali",
+        "B": "Tama",
+        "C": "Tama, pasubaling ang traffic enforcers ay may ranggo"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-24",
+      "part": 3,
+      "number": 24,
+      "question": "Ang dalawahang highway na iyong pupuntahan ay makitid na daan. Dapat kang:",
+      "choices": {
+        "A": "maghintay hanggang sa wala nang sasakyan sa magkabilang direksyon",
+        "B": "dumiretso agad at huwag alalahanin ang tungkol sa karapatan sa daan",
+        "C": "maghintay ng iba pang mga sasakyan at sundan ang mga ito"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-25",
+      "part": 3,
+      "number": 25,
+      "question": "Ano ang ibig sabihin ng sinyas trapiko na ito?",
+      "choices": {
+        "A": "Bawal pumasok",
+        "B": "Umpisa ng itinakdang bilis",
+        "C": "Katapusan ng itinakdang bilis"
+      },
+      "answer": "C",
+      "image_description": "Black-bordered white circle with a diagonal black band (end of speed limit sign)",
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-26",
+      "part": 3,
+      "number": 26,
+      "question": "Ang paglagpas sa bilis ng limitasyon ng pagmamaneho ay:",
+      "choices": {
+        "A": "pinapayagan lamang kapag lumagpas sa isa pang sasakyan",
+        "B": "pinapayagan lamang kapag ang iba pang mga sasakyan ay mas mabilis kaysa sa limitasyon ng bilis sa pagmamaneho",
+        "C": "hindi pinahihintulutan ng legal"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-27",
+      "part": 3,
+      "number": 27,
+      "question": "Ano ang gagawin mo kung ang break lights ng nasa harap mong sasakyan ay umilaw?",
+      "choices": {
+        "A": "Maghandang pumreno",
+        "B": "Bumusina",
+        "C": "Lumiko sa kanan o kaliwa"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-28",
+      "part": 3,
+      "number": 28,
+      "question": "Kung balak mong bumagal o huminto, dapat mong:",
+      "choices": {
+        "A": "bumusina",
+        "B": "tapakan ang iyong preno nang magaan upang buksan ang iyong mga ilaw sa preno",
+        "C": "manatili sa iyong linya pagkatapos huminto"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-29",
+      "part": 3,
+      "number": 29,
+      "question": "Ang kulay berdeng traffic light sa interseksyon ay nangangahulugang:",
+      "choices": {
+        "A": "pinahihintulutang tumawid ang mga tao sa lahat ng tawirang pantao",
+        "B": "hindi pinahihintulutang tumawid ang mga tao sa lahat ng tawirang pantao",
+        "C": "ang mga sasakyan sa kabilang kalsada ay nakahinto"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-30",
+      "part": 3,
+      "number": 30,
+      "question": "May nag-iintay na makatawid sa tawiran ng taong naglalakad. Nakatayo pa sila sa may semento. Ano ang gagawin mo?",
+      "choices": {
+        "A": "Bilisan bago sila makapunta sa tawiran",
+        "B": "Huminto, hayaan silang makatawid, maghintay",
+        "C": "Huwag pansinin ang mga ito habang sila ay nasa bangketa pa"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-31",
+      "part": 3,
+      "number": 31,
+      "question": "Ano ang dapat mong gawin kung basa ang kalsada?",
+      "choices": {
+        "A": "Bilisan pa ang takbo",
+        "B": "Magpatuloy sa pagliko-liko",
+        "C": "Bagalan ang takbo"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-32",
+      "part": 3,
+      "number": 32,
+      "question": "Ang ibig sabihin ng kumikislap na pulang ilaw ay:",
+      "choices": {
+        "A": "huminto",
+        "B": "pagpatuloy",
+        "C": "bagalan ang takbo"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-33",
+      "part": 3,
+      "number": 33,
+      "question": "Ano ang nararapat gawin kung may sasakyang nag-overtake sa iyo?",
+      "choices": {
+        "A": "Bilisan ang takbo upang walang makapag-overtake",
+        "B": "Panatilihin ang bilis ng takbo",
+        "C": "Tapakan ang preno at hayaang makalampas ang sasakyang mag-o-overtake"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-34",
+      "part": 3,
+      "number": 34,
+      "question": "Alin sa mga sumusunod ang hindi ligtas na lugar sa paglusot o pag-overtake?",
+      "choices": {
+        "A": "Kapag papalapit sa tulay o kurbada",
+        "B": "Sa interseksyon",
+        "C": "Lahat ng sagot"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-35",
+      "part": 3,
+      "number": 35,
+      "question": "Alin sa mga sumusunod ang nakalarawan?",
+      "choices": {
+        "A": "Matarik ang kalsada",
+        "B": "Sirang kalsada",
+        "C": "Ilog"
+      },
+      "answer": "C",
+      "image_description": "Red-bordered warning triangle showing a car falling off a quay or riverbank into water",
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-36",
+      "part": 3,
+      "number": 36,
+      "question": "Ang ibig sabihin ng sign ng trapiko sa kalsada na “Yield the right of way” ay:",
+      "choices": {
+        "A": "baliktad na tatsulok",
+        "B": "patayong tatsulok",
+        "C": "pahiga na tatsulok"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-37",
+      "part": 3,
+      "number": 37,
+      "question": "Kapag ang sasakyang nakaharap sa iyo ay may nakakasilaw na ilaw na bumubulag sa iyong paningin, ano ang gagawin mo?",
+      "choices": {
+        "A": "Buksan ang iyong head light ng nakakasilaw",
+        "B": "Huwag tumingin sa nakakasilaw na ilaw, tumingin ng mabilis sa kanang bahagi ng daan",
+        "C": "Tumingin sa nakakasilaw na ilaw"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-38",
+      "part": 3,
+      "number": 38,
+      "question": "Ang mga signs na bilog, nakabaliktad na tatsulok o octagonal, at may pulang kulay na hangganan o red colored border ay tinatawag na:",
+      "choices": {
+        "A": "mga palatandaan ng regulasyon",
+        "B": "mga warning Sign",
+        "C": "mga palatandaan na nagbibigay kaalaman"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-39",
+      "part": 3,
+      "number": 39,
+      "question": "Ano ang pinakamabuting alituntuning pangkaligtasan habang ikaw ay nagmamaneho?",
+      "choices": {
+        "A": "Huwag ipilit ang karapatan sa daan",
+        "B": "Bumusina upang igiit ang iyong karapatan sa daan",
+        "C": "Laging igiit ang karapatan sa daan"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-40",
+      "part": 3,
+      "number": 40,
+      "question": "Kapag kailangan mo ng salamin sa mata para makakita ng maayos, kailan mo dapat ito isuot?",
+      "choices": {
+        "A": "Sa pangit na panahon",
+        "B": "Sa mabigat na daloy ng trapiko",
+        "C": "Kapag nagmamaneho"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-41",
+      "part": 3,
+      "number": 41,
+      "question": "Sino ang partikular na hindi kasama sa R.A. No. 10666?",
+      "choices": {
+        "A": "Batang nangangailangan agad ng atensyong medikal",
+        "B": "Batang kailangang pumunta sa paaralan",
+        "C": "Lahat ng nabanggit"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-42",
+      "part": 3,
+      "number": 42,
+      "question": "Ang kumikislap na berdeng ilaw ay nangangahulugang:",
+      "choices": {
+        "A": "hinto",
+        "B": "magpatuloy ng may pag-iingat",
+        "C": "bagalan at maghanda sa paghinto kung saan tumatawid ang taong naglalakad"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-43",
+      "part": 3,
+      "number": 43,
+      "question": "Magkano ang ipinataw na multa sa unang opensong paglabag sa R.A. No. 10666 sa Safety Children Aboard Motorcycle?",
+      "choices": {
+        "A": "Php 1,500",
+        "B": "Php 3,000",
+        "C": "Php 5,000"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-44",
+      "part": 3,
+      "number": 44,
+      "question": "Ang U-turn ay ginagamit para baguhin ang direksyon. Alin sa mga sumusunod ang pinapayagan?",
+      "choices": {
+        "A": "Kung saan walang U-Turn sign na nakalagay",
+        "B": "Sa one-way na kalye",
+        "C": "Kung walang sasakyan na paparating sa kabilang panig na magreresulta ng sagabal o masamang aksidente"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-45",
+      "part": 3,
+      "number": 45,
+      "question": "Alin sa mga sumusunod ang nakalarawan?",
+      "choices": {
+        "A": "Bawal tumawid ang hayop",
+        "B": "Kulungan ng hayop",
+        "C": "Tawiran ng hayop"
+      },
+      "answer": "C",
+      "image_description": "Red-bordered warning triangle with a black cow silhouette",
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-46",
+      "part": 3,
+      "number": 46,
+      "question": "Nagpaplano ka ng mahabang paglalakbay. Kailangan mo pa bang magplano ng mga pagpapahinga?",
+      "choices": {
+        "A": "Hindi, hindi ka masyadong mapapagod kapag nakarating ka agad",
+        "B": "Hindi, pagpapagasolina lamang ang kailangan",
+        "C": "Oo, makakatulong ito sa konsentrasyon"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-47",
+      "part": 3,
+      "number": 47,
+      "question": "Kapag naunahan ka ng kotse, ano ang dapat mong gawin?",
+      "choices": {
+        "A": "Dagdagan ang bilis upang hindi maabutan",
+        "B": "Manatili sa kasalukuyang bilis",
+        "C": "Pindutin ang preno at hayaan ng mauna ang sasakyan"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-48",
+      "part": 3,
+      "number": 48,
+      "question": "Sa basang daan, dapat kang:",
+      "choices": {
+        "A": "patuloy na paggewang",
+        "B": "magmabagal",
+        "C": "dagdagan ang iyong bilis"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-49",
+      "part": 3,
+      "number": 49,
+      "question": "Ano ang nararapat mong gawin kung ikaw ay umiinom ng mga gamot na maaaring makaapekto sa iyong pagmamaneho?",
+      "choices": {
+        "A": "Humingi ng payo sa doktor bago magmaneho",
+        "B": "Magmaneho lamang kung may kasama na lisensyadong driver",
+        "C": "Limitahan ang pagmamaneho sa umaga"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-50",
+      "part": 3,
+      "number": 50,
+      "question": "Ang isang putol-putol na puting linya sa dalawang daan na kalsada ay:",
+      "choices": {
+        "A": "walang mag-o-overtake",
+        "B": "pagdaan o pag-overtake ay maaaring gawin kahit anong oras",
+        "C": "naghahati sa trapiko na gumagalaw sa magkabilang direksyon"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-51",
+      "part": 3,
+      "number": 51,
+      "question": "Ano ang dapat mong gawin bago bumago ng mga daanan?",
+      "choices": {
+        "A": "Gumawa ng signal",
+        "B": "Suriin ang trapiko sa unahan",
+        "C": "Suriin sa salamin kung may trapiko sa likod"
+      },
+      "answer": "A",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-52",
+      "part": 3,
+      "number": 52,
+      "question": "Ang traffic sign na “No Stopping” ay nangangahulugan na:",
+      "choices": {
+        "A": "maaari kang huminto sandali kung magsasakay o magbababa ng pasahero ng mabilis",
+        "B": "hindi maaaring huminto maliban kung tatanggap ng tawag",
+        "C": "hindi ka maaaring huminto maliban kung pinapahinto ng traffic enforcers"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-53",
+      "part": 3,
+      "number": 53,
+      "question": "Ayon sa mga sumusunod, alin ang hindi ipinagbabawal ng Anti-Distracted Driving Act?",
+      "choices": {
+        "A": "Pagbabasa ng e-books o e-mail",
+        "B": "Pagbabadala o pagbabasa ng mensahe mula sa iyong mobile device",
+        "C": "Paggamit ng hands-free device"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-54",
+      "part": 3,
+      "number": 54,
+      "question": "Ano ang dapat gawin ng driver kung siya ay nasa loob na ng interseksyon nang biglang maging dilaw ang ilaw pantrapiko?",
+      "choices": {
+        "A": "Bagalan ang takbo upang hayaan ang ibang mga sasakyan na makatawid",
+        "B": "Otomatikong huminto sa kalsada",
+        "C": "Ang driver ay maaring magpatuloy nang maingat"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-55",
+      "part": 3,
+      "number": 55,
+      "question": "Ano ang ibig sabihin ng senyas trapiko na ito?",
+      "choices": {
+        "A": "One-way",
+        "B": "Bawal pumasok ang lahat ng klase ng sasakyan",
+        "C": "Pagtatapos ng kalsada sa unahan"
+      },
+      "answer": "A",
+      "image_description": "Blue rectangular sign with a white upward arrow",
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-56",
+      "part": 3,
+      "number": 56,
+      "question": "Ang mga traffic sign, traffic signal, mga babala, at pavement markings ay para sa:",
+      "choices": {
+        "A": "motorista lamang",
+        "B": "lahat ng gumagamit ng kalsada",
+        "C": "mga taong dumadaan lamang"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-57",
+      "part": 3,
+      "number": 57,
+      "question": "Kapag papalapit sa interseksyong may karatulang nagsasabing magpadaan o yield, kailangang:",
+      "choices": {
+        "A": "huminto bago pumasok sa interseksyon",
+        "B": "bagalan ang takbo, pagkatapos ay pumasok sa interseksyon kung ligtas",
+        "C": "pumasok agad sa interseksyon"
+      },
+      "answer": "B",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-58",
+      "part": 3,
+      "number": 58,
+      "question": "Ang mga signal sa pagliko ay dapat gamitin:",
+      "choices": {
+        "A": "bago umalis sa interseksyon",
+        "B": "habang patungo sa interseksyon",
+        "C": "bago lumiko sa interseksyon"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-59",
+      "part": 3,
+      "number": 59,
+      "question": "Ang driver ay nararapat na laging magbigay ng daan sa mga sasakyang may blinkers at sirena na nakabukas dahil sila ay:",
+      "choices": {
+        "A": "malalaking sasakyan",
+        "B": "maliliit na sasakyan",
+        "C": "sasakyang tumutugon sa gipit na kalagayan/emergency"
+      },
+      "answer": "C",
+      "image_description": null,
+      "image_file": null,
+      "duplicate_of": null
+    },
+    {
+      "id": "A-TL-3-60",
+      "part": 3,
+      "number": 60,
+      "question": "Lumapit ka sa isang kantong hindi gumagana ang mga ilaw ng trapiko. Isang traffic enforcer ang nagbibigay ng signal na ito. Dapat mo:",
+      "choices": {
+        "A": "huminto sa linya ng paghinto",
+        "B": "iiwan lang",
+        "C": "itigil ang antas sa braso ng nakakasakit"
+      },
+      "answer": "A",
+      "image_description": "Traffic enforcer in a reflective yellow-green jacket and white cap holding one hand raised",
+      "image_file": null,
+      "duplicate_of": null
+    }
+  ]
+}

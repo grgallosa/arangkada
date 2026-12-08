@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "sets": [
+    {
+      "set": "B-EN",
+      "file": "sets/b-en.json",
+      "exam": "B",
+      "license_codes": [
+        "B",
+        "B1",
+        "B2"
+      ],
+      "language": "en",
+      "title": "Light Vehicle (Code B, B1, B2) - English",
+      "question_count": 120,
+      "revision": "94e3bb73569a7545cee0e971041fa69df527748db7c27d547642c901e0519912"
+    },
+    {
+      "set": "B-TL",
+      "file": "sets/b-tl.json",
+      "exam": "B",
+      "license_codes": [
+        "B",
+        "B1",
+        "B2"
+      ],
+      "language": "tl",
+      "title": "Light Vehicle (Code B, B1, B2) - Tagalog",
+      "question_count": 180,
+      "revision": "a543871b239cc9a09a9c18f221e472b0a34490dcc80bc0b257deadf87e187f6c"
+    },
+    {
+      "set": "A-EN",
+      "file": "sets/a-en.json",
+      "exam": "A",
+      "license_codes": [
+        "A",
+        "A1"
+      ],
+      "language": "en",
+      "title": "Motorcycle (Code A, A1) - English",
+      "question_count": 120,
+      "revision": "d548a476ea737e1be6649b0a828a65f76d7b3577f7398de211749945ce40de96"
+    },
+    {
+      "set": "A-TL",
+      "file": "sets/a-tl.json",
+      "exam": "A",
+      "license_codes": [
+        "A",
+        "A1"
+      ],
+      "language": "tl",
+      "title": "Motorcycle (Code A, A1) - Tagalog",
+      "question_count": 180,
+      "revision": "948b5ca19d3c1c8d6aea28953157e04e2b7bce6a91792b945671a04a73107a6e"
+    }
+  ]
+}

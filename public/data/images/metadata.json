@@ -1,0 +1,212 @@
+{
+  "road-signs/broken-center-line.v1.svg": {
+    "image_file": "road-signs/broken-center-line.v1.svg",
+    "image_width": 512,
+    "image_height": 512,
+    "bytes": 316
+  },
+  "road-signs/double-solid-center-line.v1.svg": {
+    "image_file": "road-signs/double-solid-center-line.v1.svg",
+    "image_width": 512,
+    "image_height": 512,
+    "bytes": 226
+  },
+  "road-signs/end-speed-30.v1.svg": {
+    "image_file": "road-signs/end-speed-30.v1.svg",
+    "image_width": 512,
+    "image_height": 512,
+    "bytes": 1658
+  },
+  "road-signs/end-speed-60.v1.svg": {
+    "image_file": "road-signs/end-speed-60.v1.svg",
+    "image_width": 512,
+    "image_height": 512,
+    "bytes": 545
+  },
+  "road-signs/give-way-sign-optimized.v1.svg": {
+    "image_file": "road-signs/give-way-sign-optimized.v1.svg",
+    "image_width": 512,
+    "image_height": 512,
+    "bytes": 864
+  },
+  "road-signs/green-traffic-light-illuminated.v1.svg": {
+    "image_file": "road-signs/green-traffic-light-illuminated.v1.svg",
+    "image_width": 512,
+    "image_height": 512,
+    "bytes": 319
+  },
+  "road-signs/no-entry.v1.svg": {
+    "image_file": "road-signs/no-entry.v1.svg",
+    "image_width": 512,
+    "image_height": 512,
+    "bytes": 273
+  },
+  "road-signs/no-left-turn-optimized-1.v1.svg": {
+    "image_file": "road-signs/no-left-turn-optimized-1.v1.svg",
+    "image_width": 512,
+    "image_height": 512,
+    "bytes": 329
+  },
+  "road-signs/no-parking-sign.v1.svg": {
+    "image_file": "road-signs/no-parking-sign.v1.svg",
+    "image_width": 512,
+    "image_height": 512,
+    "bytes": 415
+  },
+  "road-signs/no-u-turn.v1.svg": {
+    "image_file": "road-signs/no-u-turn.v1.svg",
+    "image_width": 512,
+    "image_height": 512,
+    "bytes": 977
+  },
+  "road-signs/one-way.v1.svg": {
+    "image_file": "road-signs/one-way.v1.svg",
+    "image_width": 512,
+    "image_height": 512,
+    "bytes": 699
+  },
+  "road-signs/pass-either-side.v1.svg": {
+    "image_file": "road-signs/pass-either-side.v1.svg",
+    "image_width": 512,
+    "image_height": 512,
+    "bytes": 787
+  },
+  "road-signs/pedestrian-crossing-sign.v1.svg": {
+    "image_file": "road-signs/pedestrian-crossing-sign.v1.svg",
+    "image_width": 512,
+    "image_height": 512,
+    "bytes": 528
+  },
+  "road-signs/red-traffic-light-illuminated.v1.svg": {
+    "image_file": "road-signs/red-traffic-light-illuminated.v1.svg",
+    "image_width": 512,
+    "image_height": 512,
+    "bytes": 319
+  },
+  "road-signs/right-curved.v1.svg": {
+    "image_file": "road-signs/right-curved.v1.svg",
+    "image_width": 512,
+    "image_height": 512,
+    "bytes": 473
+  },
+  "road-signs/road-work-ahead-panel.v1.svg": {
+    "image_file": "road-signs/road-work-ahead-panel.v1.svg",
+    "image_width": 512,
+    "image_height": 512,
+    "bytes": 475
+  },
+  "road-signs/side-road-junction-right-warning-sign.v1.svg": {
+    "image_file": "road-signs/side-road-junction-right-warning-sign.v1.svg",
+    "image_width": 512,
+    "image_height": 512,
+    "bytes": 382
+  },
+  "road-signs/slipery-road.v1.svg": {
+    "image_file": "road-signs/slipery-road.v1.svg",
+    "image_width": 512,
+    "image_height": 512,
+    "bytes": 667
+  },
+  "road-signs/solid-dashed-center-line.v1.svg": {
+    "image_file": "road-signs/solid-dashed-center-line.v1.svg",
+    "image_width": 512,
+    "image_height": 512,
+    "bytes": 355
+  },
+  "road-signs/stop-sign.v1.svg": {
+    "image_file": "road-signs/stop-sign.v1.svg",
+    "image_width": 512,
+    "image_height": 512,
+    "bytes": 591
+  },
+  "road-signs/traffic-lights-warning-sign.v1.svg": {
+    "image_file": "road-signs/traffic-lights-warning-sign.v1.svg",
+    "image_width": 512,
+    "image_height": 512,
+    "bytes": 619
+  },
+  "road-signs/two-way-traffic.v1.svg": {
+    "image_file": "road-signs/two-way-traffic.v1.svg",
+    "image_width": 512,
+    "image_height": 512,
+    "bytes": 307
+  },
+  "road-signs/warning-bumpy-road.v1.svg": {
+    "image_file": "road-signs/warning-bumpy-road.v1.svg",
+    "image_width": 512,
+    "image_height": 512,
+    "bytes": 744
+  },
+  "road-signs/warning-curve-left.v1.svg": {
+    "image_file": "road-signs/warning-curve-left.v1.svg",
+    "image_width": 512,
+    "image_height": 512,
+    "bytes": 976
+  },
+  "road-signs/warning-dangerous-crossroads.v1.svg": {
+    "image_file": "road-signs/warning-dangerous-crossroads.v1.svg",
+    "image_width": 512,
+    "image_height": 512,
+    "bytes": 910
+  },
+  "road-signs/warning-double-curve-left.v1.svg": {
+    "image_file": "road-signs/warning-double-curve-left.v1.svg",
+    "image_width": 512,
+    "image_height": 512,
+    "bytes": 1043
+  },
+  "road-signs/warning-double-curve-right.v1.svg": {
+    "image_file": "road-signs/warning-double-curve-right.v1.svg",
+    "image_width": 512,
+    "image_height": 512,
+    "bytes": 1049
+  },
+  "road-signs/warning-downhill.v1.svg": {
+    "image_file": "road-signs/warning-downhill.v1.svg",
+    "image_width": 512,
+    "image_height": 512,
+    "bytes": 587
+  },
+  "road-signs/warning-intersection.v1.svg": {
+    "image_file": "road-signs/warning-intersection.v1.svg",
+    "image_width": 512,
+    "image_height": 512,
+    "bytes": 911
+  },
+  "road-signs/warning-merging-traffic.v1.svg": {
+    "image_file": "road-signs/warning-merging-traffic.v1.svg",
+    "image_width": 512,
+    "image_height": 512,
+    "bytes": 6571
+  },
+  "road-signs/warning-railway-crossing.v1.svg": {
+    "image_file": "road-signs/warning-railway-crossing.v1.svg",
+    "image_width": 512,
+    "image_height": 512,
+    "bytes": 2234
+  },
+  "road-signs/warning-reverse-curve.v1.svg": {
+    "image_file": "road-signs/warning-reverse-curve.v1.svg",
+    "image_width": 512,
+    "image_height": 512,
+    "bytes": 761
+  },
+  "road-signs/warning-rockfall.v1.svg": {
+    "image_file": "road-signs/warning-rockfall.v1.svg",
+    "image_width": 512,
+    "image_height": 512,
+    "bytes": 1408
+  },
+  "road-signs/warning-uphill.v1.svg": {
+    "image_file": "road-signs/warning-uphill.v1.svg",
+    "image_width": 512,
+    "image_height": 512,
+    "bytes": 587
+  },
+  "road-signs/yellow-traffic-light-illuminated.v1.svg": {
+    "image_file": "road-signs/yellow-traffic-light-illuminated.v1.svg",
+    "image_width": 512,
+    "image_height": 512,
+    "bytes": 319
+  }
+}
