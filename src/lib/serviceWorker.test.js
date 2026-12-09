@@ -92,7 +92,7 @@ test('activation removes old app caches but leaves other apps alone', async () =
   const w = worker();
   await w.lifecycle('install');
   const shell = [...w.stores.keys()][0];
-  const prefix = shell.slice(0, shell.lastIndexOf('-shell-'));
+  const prefix = shell.slice(0, shell.lastIndexOf('shell-'));
   await w.caches.open(prefix + 'shell-old');
   await w.caches.open(prefix + 'set-A-EN-previous');
   await w.caches.open(prefix + 'runtime');
