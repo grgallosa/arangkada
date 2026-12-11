@@ -23,6 +23,7 @@ function PictureImage({ src, alt, width, height, flip, loading }) {
       height={hasDimensions ? height : 320}
       loading={loading}
       decoding="async"
+      fetchPriority="high"
       style={flip ? { transform: 'scaleX(-1)' } : undefined}
       onError={() => setFailed(true)}
     />

@@ -22,8 +22,8 @@
       "image_description": "Rear view of a white car with a blue wheelchair (disability) sticker on the back window, circled in red with a red arrow pointing to it",
       "image_file": "road-signs/created-svg/B-TL-1-01.webp",
       "duplicate_of": null,
-      "image_width": 1024,
-      "image_height": 1024
+      "image_width": 640,
+      "image_height": 640
     },
     {
       "id": "B-TL-1-02",
@@ -527,7 +527,7 @@
       },
       "answer": "B",
       "image_description": "Yellow-green circle with black border showing two walking pedestrians (a child and an adult)",
-      "image_file": "road-signs/signs_renamed/pedestrian-crossing.svg",
+      "image_file": "road-signs/pedestrian-crossing.svg",
       "duplicate_of": null,
       "image_width": 512,
       "image_height": 512
@@ -604,7 +604,7 @@
       },
       "answer": "A",
       "image_description": "Photo of a traffic enforcer in a yellow jacket and white cap with one hand raised (stop signal). Choice labels on this slide are shown as (A), (B), (C).",
-      "image_file": "road-signs/signs_renamed/stop-sign-enforcer.webp",
+      "image_file": "road-signs/stop-sign-enforcer.webp",
       "duplicate_of": null,
       "image_width": 1167,
       "image_height": 1167
@@ -758,7 +758,7 @@
       },
       "answer": "C",
       "image_description": "Yellow rounded-square sign with two flashing orange lights at the top and a blue circle containing a white arrow pointing down-left",
-      "image_file": "road-signs/truck_flashing_sign.svg",
+      "image_file": "road-signs/truck-flashing-sign.svg",
       "duplicate_of": null,
       "image_width": 512,
       "image_height": 512

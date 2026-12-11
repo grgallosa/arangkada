@@ -11,12 +11,6 @@
     "image_height": 512,
     "bytes": 226
   },
-  "road-signs/end-speed-30.v1.svg": {
-    "image_file": "road-signs/end-speed-30.v1.svg",
-    "image_width": 512,
-    "image_height": 512,
-    "bytes": 1658
-  },
   "road-signs/end-speed-60.v1.svg": {
     "image_file": "road-signs/end-speed-60.v1.svg",
     "image_width": 512,
@@ -47,35 +41,11 @@
     "image_height": 512,
     "bytes": 329
   },
-  "road-signs/no-parking-sign.v1.svg": {
-    "image_file": "road-signs/no-parking-sign.v1.svg",
-    "image_width": 512,
-    "image_height": 512,
-    "bytes": 415
-  },
-  "road-signs/no-u-turn.v1.svg": {
-    "image_file": "road-signs/no-u-turn.v1.svg",
-    "image_width": 512,
-    "image_height": 512,
-    "bytes": 977
-  },
-  "road-signs/one-way.v1.svg": {
-    "image_file": "road-signs/one-way.v1.svg",
-    "image_width": 512,
-    "image_height": 512,
-    "bytes": 699
-  },
   "road-signs/pass-either-side.v1.svg": {
     "image_file": "road-signs/pass-either-side.v1.svg",
     "image_width": 512,
     "image_height": 512,
     "bytes": 787
-  },
-  "road-signs/pedestrian-crossing-sign.v1.svg": {
-    "image_file": "road-signs/pedestrian-crossing-sign.v1.svg",
-    "image_width": 512,
-    "image_height": 512,
-    "bytes": 528
   },
   "road-signs/red-traffic-light-illuminated.v1.svg": {
     "image_file": "road-signs/red-traffic-light-illuminated.v1.svg",
@@ -107,12 +77,6 @@
     "image_height": 512,
     "bytes": 667
   },
-  "road-signs/solid-dashed-center-line.v1.svg": {
-    "image_file": "road-signs/solid-dashed-center-line.v1.svg",
-    "image_width": 512,
-    "image_height": 512,
-    "bytes": 355
-  },
   "road-signs/stop-sign.v1.svg": {
     "image_file": "road-signs/stop-sign.v1.svg",
     "image_width": 512,
@@ -143,24 +107,6 @@
     "image_height": 512,
     "bytes": 976
   },
-  "road-signs/warning-dangerous-crossroads.v1.svg": {
-    "image_file": "road-signs/warning-dangerous-crossroads.v1.svg",
-    "image_width": 512,
-    "image_height": 512,
-    "bytes": 910
-  },
-  "road-signs/warning-double-curve-left.v1.svg": {
-    "image_file": "road-signs/warning-double-curve-left.v1.svg",
-    "image_width": 512,
-    "image_height": 512,
-    "bytes": 1043
-  },
-  "road-signs/warning-double-curve-right.v1.svg": {
-    "image_file": "road-signs/warning-double-curve-right.v1.svg",
-    "image_width": 512,
-    "image_height": 512,
-    "bytes": 1049
-  },
   "road-signs/warning-downhill.v1.svg": {
     "image_file": "road-signs/warning-downhill.v1.svg",
     "image_width": 512,
@@ -173,12 +119,6 @@
     "image_height": 512,
     "bytes": 911
   },
-  "road-signs/warning-merging-traffic.v1.svg": {
-    "image_file": "road-signs/warning-merging-traffic.v1.svg",
-    "image_width": 512,
-    "image_height": 512,
-    "bytes": 6571
-  },
   "road-signs/warning-railway-crossing.v1.svg": {
     "image_file": "road-signs/warning-railway-crossing.v1.svg",
     "image_width": 512,
@@ -190,12 +130,6 @@
     "image_width": 512,
     "image_height": 512,
     "bytes": 761
-  },
-  "road-signs/warning-rockfall.v1.svg": {
-    "image_file": "road-signs/warning-rockfall.v1.svg",
-    "image_width": 512,
-    "image_height": 512,
-    "bytes": 1408
   },
   "road-signs/warning-uphill.v1.svg": {
     "image_file": "road-signs/warning-uphill.v1.svg",

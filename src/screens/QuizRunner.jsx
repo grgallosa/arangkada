@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef } from 'react';
 import QuestionCard from '../components/QuestionCard.jsx';
 import { choiceLetters } from '../lib/loader.js';
+import { preloadQuestionImages } from '../lib/imagePreload.js';
 
 /**
  * Runs an exam: one question at a time, no feedback while answering, then Save.
@@ -44,6 +45,11 @@ export default function QuizRunner({ session, byId, onAnswer, onIndex, onFinish 
     window.scrollTo(0, 0);
     headingRef.current?.focus({ preventScroll: true });
   }, [idx]);
+
+  // Preload/decode upcoming (and previous) question images so fast Next clicks don't pop in.
+  useEffect(() => {
+    if (q) preloadQuestionImages(questions, idx);
+  }, [idx, q, questions]);
 
   if (!q) return <p className="empty">No questions available for this exam.</p>;
 
