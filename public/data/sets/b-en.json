@@ -1131,6 +1131,16 @@
           "file": "road-signs/no-entry.v1.svg",
           "width": 512,
           "height": 512
+        },
+        "A": {
+          "file": "road-signs/created-svg/B-EN-2-09-A.svg",
+          "width": 512,
+          "height": 512
+        },
+        "C": {
+          "file": "road-signs/created-svg/B-EN-2-09-C.svg",
+          "width": 512,
+          "height": 512
         }
       }
     },
@@ -1191,8 +1201,10 @@
       },
       "answer": "A",
       "image_description": "Dark overhead lane-control sign with two flashing yellow lights on either side of a diagonal arrow made of white dots",
-      "image_file": null,
-      "duplicate_of": null
+      "image_file": "road-signs/created-svg/B-EN-2-13.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
     },
     {
       "id": "B-EN-2-14",
@@ -1328,8 +1340,10 @@
       },
       "answer": "C",
       "image_description": "Rear view of a cyclist in a green helmet extending one arm out to the side (turn signal)",
-      "image_file": null,
-      "duplicate_of": null
+      "image_file": "road-signs/created-svg/B-EN-2-22.webp",
+      "duplicate_of": null,
+      "image_width": 832,
+      "image_height": 1175
     },
     {
       "id": "B-EN-2-23",

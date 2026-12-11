@@ -20,8 +20,10 @@
       },
       "answer": "C",
       "image_description": "Rear view of a white car with a blue wheelchair (disability) sticker on the back window, circled in red with a red arrow pointing to it",
-      "image_file": null,
-      "duplicate_of": null
+      "image_file": "road-signs/created-svg/B-TL-1-01.webp",
+      "duplicate_of": null,
+      "image_width": 1024,
+      "image_height": 1024
     },
     {
       "id": "B-TL-1-02",
@@ -107,6 +109,11 @@
           "file": "road-signs/created-svg/B-TL-1-06-C.svg",
           "width": 512,
           "height": 512
+        },
+        "B": {
+          "file": "road-signs/extra_red-prohibition-ring-blank.svg",
+          "width": 512,
+          "height": 512
         }
       }
     },
@@ -187,6 +194,16 @@
       "choice_images": {
         "B": {
           "file": "road-signs/no-entry.v1.svg",
+          "width": 512,
+          "height": 512
+        },
+        "A": {
+          "file": "road-signs/created-svg/B-EN-2-09-A.svg",
+          "width": 512,
+          "height": 512
+        },
+        "C": {
+          "file": "road-signs/created-svg/B-EN-2-09-C.svg",
           "width": 512,
           "height": 512
         }
@@ -430,6 +447,11 @@
           "file": "road-signs/created-svg/B-TL-1-26-C.svg",
           "width": 512,
           "height": 512
+        },
+        "A": {
+          "file": "road-signs/signs_renamed/extra_warning-two-up-arrows.svg",
+          "width": 512,
+          "height": 512
         }
       }
     },
@@ -582,8 +604,10 @@
       },
       "answer": "A",
       "image_description": "Photo of a traffic enforcer in a yellow jacket and white cap with one hand raised (stop signal). Choice labels on this slide are shown as (A), (B), (C).",
-      "image_file": null,
-      "duplicate_of": null
+      "image_file": "road-signs/signs_renamed/stop-sign-enforcer.webp",
+      "duplicate_of": null,
+      "image_width": 1167,
+      "image_height": 1167
     },
     {
       "id": "B-TL-1-37",
@@ -2323,6 +2347,11 @@
         },
         "B": {
           "file": "road-signs/created-svg/B-TL-3-30-B.svg",
+          "width": 512,
+          "height": 512
+        },
+        "A": {
+          "file": "road-signs/extra_red-prohibition-ring-blank.svg",
           "width": 512,
           "height": 512
         }
