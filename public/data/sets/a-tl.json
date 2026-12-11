@@ -79,7 +79,9 @@
       },
       "answer": "B",
       "image_description": "Square white sign with a red-ringed '60' and the word ZONE",
-      "image_file": null,
+      "image_file": "road-signs/speed-limit-zone-60.svg",
+      "image_width": 512,
+      "image_height": 512,
       "duplicate_of": null
     },
     {
@@ -381,7 +383,9 @@
       },
       "answer": "C",
       "image_description": "License plate reading 'BNY 104' with 'NCR' below",
-      "image_file": null,
+      "image_file": "road-signs/license-plate-bny104.svg",
+      "image_width": 512,
+      "image_height": 512,
       "duplicate_of": null
     },
     {
@@ -531,7 +535,9 @@
       },
       "answer": "C",
       "image_description": "Photo of a road with a solid white edge line along the shoulder and a red arrow pointing at it",
-      "image_file": null,
+      "image_file": "road-signs/edge-line.webp",
+      "image_width": 640,
+      "image_height": 480,
       "duplicate_of": null
     },
     {
@@ -681,7 +687,9 @@
       },
       "answer": "C",
       "image_description": "White sign with a red-crossed 'P' symbol and the text 'ANYTIME Mon-Fri' with a double-headed arrow",
-      "image_file": null,
+      "image_file": "road-signs/no-parking-anytime-mon-fri.svg",
+      "image_width": 512,
+      "image_height": 512,
       "duplicate_of": null
     },
     {
@@ -831,7 +839,9 @@
       },
       "answer": "C",
       "image_description": "Yellow-green circle with black border showing two walking pedestrians (a child and an adult)",
-      "image_file": null,
+      "image_file": "road-signs/pedestrian-crossing.svg",
+      "image_width": 512,
+      "image_height": 512,
       "duplicate_of": null
     },
     {
@@ -981,7 +991,9 @@
       },
       "answer": "C",
       "image_description": "Yellow square sign with two orange flashing lights and a blue circle containing a white arrow pointing down-left",
-      "image_file": null,
+      "image_file": "road-signs/truck-flashing-sign.svg",
+      "image_width": 512,
+      "image_height": 512,
       "duplicate_of": null
     },
     {
@@ -1116,7 +1128,9 @@
       },
       "answer": "C",
       "image_description": "Vertical black-and-white chevron (upward arrow) stripe pattern",
-      "image_file": null,
+      "image_file": "road-signs/extra-chevron-alignment-marker.svg",
+      "image_width": 512,
+      "image_height": 512,
       "duplicate_of": null
     },
     {
@@ -2043,7 +2057,9 @@
       },
       "answer": "B",
       "image_description": "Red-bordered warning triangle showing a main road with a side road joining from the right",
-      "image_file": null,
+      "image_file": "road-signs/warning-side-junction.svg",
+      "image_width": 512,
+      "image_height": 512,
       "duplicate_of": null
     },
     {
@@ -2193,7 +2209,9 @@
       },
       "answer": "C",
       "image_description": "Black-bordered white circle with a diagonal black band (end of speed limit sign)",
-      "image_file": null,
+      "image_file": "road-signs/end-of-all-restrictions.svg",
+      "image_width": 512,
+      "image_height": 512,
       "duplicate_of": null
     },
     {
@@ -2343,7 +2361,9 @@
       },
       "answer": "C",
       "image_description": "Red-bordered warning triangle showing a car falling off a quay or riverbank into water",
-      "image_file": null,
+      "image_file": "road-signs/warning-quay.svg",
+      "image_width": 512,
+      "image_height": 512,
       "duplicate_of": null
     },
     {
@@ -2493,7 +2513,9 @@
       },
       "answer": "C",
       "image_description": "Red-bordered warning triangle with a black cow silhouette",
-      "image_file": null,
+      "image_file": "road-signs/warning-cattle.svg",
+      "image_width": 512,
+      "image_height": 512,
       "duplicate_of": null
     },
     {
@@ -2643,7 +2665,9 @@
       },
       "answer": "A",
       "image_description": "Blue rectangular sign with a white upward arrow",
-      "image_file": null,
+      "image_file": "road-signs/one-way-ahead.svg",
+      "image_width": 512,
+      "image_height": 512,
       "duplicate_of": null
     },
     {
@@ -2718,7 +2742,9 @@
       },
       "answer": "A",
       "image_description": "Traffic enforcer in a reflective yellow-green jacket and white cap holding one hand raised",
-      "image_file": null,
+      "image_file": "road-signs/stop-sign-enforcer.webp",
+      "image_width": 1167,
+      "image_height": 1167,
       "duplicate_of": null
     }
   ]

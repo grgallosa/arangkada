@@ -82,7 +82,7 @@
       },
       "answer": "B",
       "image_description": "Red-bordered warning triangle with a black double curve beginning to the left.",
-      "image_file": "road-signs/warning-double-curve-left.v1.svg",
+      "image_file": "road-signs/warning-double-bend-left-first.svg",
       "duplicate_of": null,
       "image_width": 512,
       "image_height": 512
@@ -144,7 +144,7 @@
       },
       "answer": "A",
       "image_description": "White sign showing a U-turn arrow crossed by a red prohibition circle and slash, with NO U TURN wording.",
-      "image_file": "road-signs/no-u-turn.v1.svg",
+      "image_file": "road-signs/no-u-turn.svg",
       "duplicate_of": null,
       "image_width": 512,
       "image_height": 512
@@ -268,8 +268,10 @@
       },
       "answer": "A",
       "image_description": "Photo of an orange 'ROAD WORK AHEAD' diamond sign with traffic cones along a road",
-      "image_file": null,
-      "duplicate_of": null
+      "image_file": "road-signs/road-work-ahead-panel.v1.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
     },
     {
       "id": "B-EN-1-18",
@@ -328,8 +330,14 @@
       },
       "answer": "C",
       "image_description": "Two stacked red-bordered warning triangles, each with a black curved arrow (a right curve and a left curve)",
-      "image_file": null,
-      "duplicate_of": null
+      "image_file": "road-signs/warning-curve-left.v1.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512,
+      "additional_image_file": "road-signs/warning-curve-left.v1.svg",
+      "additional_image_width": 512,
+      "additional_image_height": 512,
+      "additional_image_flip_horizontal": true
     },
     {
       "id": "B-EN-1-22",
@@ -389,7 +397,24 @@
       "answer": "C",
       "image_description": "Three illustrations of a driver giving arm signals: [A] arm out the window with a circular arrow, [B] arm out the window with an up-down arrow, [C] arm bent upward with forearm raised. Choice texts are descriptions of these pictures.",
       "image_file": null,
-      "duplicate_of": null
+      "duplicate_of": null,
+      "choice_images": {
+        "A": {
+          "file": "road-signs/right-turn.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        "B": {
+          "file": "road-signs/slow-stop.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        "C": {
+          "file": "road-signs/left-turn.webp",
+          "width": 1024,
+          "height": 1024
+        }
+      }
     },
     {
       "id": "B-EN-1-26",
@@ -448,7 +473,7 @@
       },
       "answer": "A",
       "image_description": "Red-bordered warning triangle with a black crossroads symbol.",
-      "image_file": "road-signs/warning-intersection.v1.svg",
+      "image_file": "road-signs/warning-crossroads.svg",
       "duplicate_of": null,
       "image_width": 512,
       "image_height": 512
@@ -510,8 +535,10 @@
       },
       "answer": "C",
       "image_description": "Red-bordered warning triangle with two black curved lines narrowing toward each other (road narrows)",
-      "image_file": null,
-      "duplicate_of": null
+      "image_file": "road-signs/road-narrow-ahead.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
     },
     {
       "id": "B-EN-1-34",
@@ -570,8 +597,10 @@
       },
       "answer": "A",
       "image_description": "Red-bordered warning triangle with a black vertical line and a short side road branching to the right",
-      "image_file": null,
-      "duplicate_of": null
+      "image_file": "road-signs/warning-side-junction.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
     },
     {
       "id": "B-EN-1-38",
@@ -630,8 +659,11 @@
       },
       "answer": "C",
       "image_description": "Red circle with diagonal slash over a black right-turn arrow",
-      "image_file": null,
-      "duplicate_of": null
+      "image_file": "road-signs/no-left-turn-optimized-1.v1.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512,
+      "image_flip_horizontal": true
     },
     {
       "id": "B-EN-1-42",
@@ -753,7 +785,24 @@
       "answer": "A",
       "image_description": "Three shapes: [A] a red-ringed empty circle, [B] a solid blue circle, [C] a solid brown arrow-shaped pentagon. Choice texts are descriptions of these pictures.",
       "image_file": null,
-      "duplicate_of": null
+      "duplicate_of": null,
+      "choice_images": {
+        "A": {
+          "file": "road-signs/extra_red-prohibition-ring-blank.svg",
+          "width": 512,
+          "height": 512
+        },
+        "B": {
+          "file": "road-signs/extra_solid-circle.svg",
+          "width": 512,
+          "height": 512
+        },
+        "C": {
+          "file": "road-signs/extra_brown-arrow-board.svg",
+          "width": 512,
+          "height": 512
+        }
+      }
     },
     {
       "id": "B-EN-1-50",
@@ -812,8 +861,10 @@
       },
       "answer": "C",
       "image_description": "Red circle with diagonal slash over a black car",
-      "image_file": null,
-      "duplicate_of": null
+      "image_file": "road-signs/no-motor-vehicle.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
     },
     {
       "id": "B-EN-1-54",
@@ -872,8 +923,10 @@
       },
       "answer": "B",
       "image_description": "Red circle with diagonal slash over two side-by-side cars (one red, one black)",
-      "image_file": null,
-      "duplicate_of": null
+      "image_file": "road-signs/no-overtaking.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
     },
     {
       "id": "B-EN-1-58",
@@ -918,7 +971,24 @@
       "answer": "B",
       "image_description": "Three shapes: [A] a red-ringed empty circle, [B] an inverted triangle with red border, [C] an upright triangle with black border. Choice texts are descriptions of these pictures.",
       "image_file": null,
-      "duplicate_of": null
+      "duplicate_of": null,
+      "choice_images": {
+        "A": {
+          "file": "road-signs/extra_red-prohibition-ring-blank.svg",
+          "width": 512,
+          "height": 512
+        },
+        "B": {
+          "file": "road-signs/extra_triangle-inverted-red.svg",
+          "width": 512,
+          "height": 512
+        },
+        "C": {
+          "file": "road-signs/extra_triangle-upright-black.svg",
+          "width": 512,
+          "height": 512
+        }
+      }
     },
     {
       "id": "B-EN-2-01",
@@ -977,8 +1047,10 @@
       },
       "answer": "B",
       "image_description": "Blue square sign with a white down arrow on the left and a white up arrow on the right",
-      "image_file": null,
-      "duplicate_of": null
+      "image_file": "road-signs/two-way-traffic.v1.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
     },
     {
       "id": "B-EN-2-05",
@@ -1053,7 +1125,14 @@
       "answer": "B",
       "image_description": "Three round signs: [A] blue circle with red border and diagonal slash, [B] solid red circle with white horizontal bar, [C] small blue circle with red border and red X. Choice texts are descriptions of these pictures.",
       "image_file": null,
-      "duplicate_of": null
+      "duplicate_of": null,
+      "choice_images": {
+        "B": {
+          "file": "road-signs/no-entry.v1.svg",
+          "width": 512,
+          "height": 512
+        }
+      }
     },
     {
       "id": "B-EN-2-10",
@@ -1386,8 +1465,10 @@
       },
       "answer": "C",
       "image_description": "Photo of a road with white transverse rumble strips (red arrow pointing at them) and a yellow-and-black speed hump ahead",
-      "image_file": null,
-      "duplicate_of": null
+      "image_file": "road-signs/created-svg/B-EN-2-31.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
     },
     {
       "id": "B-EN-2-32",
@@ -1662,8 +1743,10 @@
       },
       "answer": "B",
       "image_description": "Red circle with diagonal slash over a black upward arrow",
-      "image_file": null,
-      "duplicate_of": null
+      "image_file": "road-signs/created-svg/B-TL-1-41.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
     },
     {
       "id": "B-EN-2-50",
@@ -1737,8 +1820,10 @@
       },
       "answer": "B",
       "image_description": "Red-bordered warning triangle with a black raised drawbridge over wavy water lines",
-      "image_file": null,
-      "duplicate_of": null
+      "image_file": "road-signs/created-svg/B-EN-2-54.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
     },
     {
       "id": "B-EN-2-55",

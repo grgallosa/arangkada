@@ -13,7 +13,7 @@
       "language": "en",
       "title": "Light Vehicle (Code B, B1, B2) - English",
       "question_count": 120,
-      "revision": "94e3bb73569a7545cee0e971041fa69df527748db7c27d547642c901e0519912"
+      "revision": "fdddce44e31d71504d2abff776abc5295af0e763560c7a15c8a5db9acd54196b"
     },
     {
       "set": "B-TL",
@@ -27,7 +27,7 @@
       "language": "tl",
       "title": "Light Vehicle (Code B, B1, B2) - Tagalog",
       "question_count": 180,
-      "revision": "a543871b239cc9a09a9c18f221e472b0a34490dcc80bc0b257deadf87e187f6c"
+      "revision": "797ec229f26ebbb9b53c105c9ff8b478386d8fb1023c4b926ca9b49619bbd00f"
     },
     {
       "set": "A-EN",
@@ -53,7 +53,7 @@
       "language": "tl",
       "title": "Motorcycle (Code A, A1) - Tagalog",
       "question_count": 180,
-      "revision": "948b5ca19d3c1c8d6aea28953157e04e2b7bce6a91792b945671a04a73107a6e"
+      "revision": "874faf9dda68354e20408ce13f3b608eb23b7f8074d3e37425dbc60ba3d3a41a"
     }
   ]
 }

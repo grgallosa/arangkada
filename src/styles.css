@@ -291,6 +291,7 @@ h1[tabindex], h2[tabindex] { scroll-margin-top: 5rem; }
 .picture-missing > svg { flex: none; margin-top: 2px; color: var(--ink-2); }
 .picture-missing p { font-size: 0.9375rem; line-height: 1.45; }
 .picture-frame.picture-missing { align-items: center; overflow-wrap: anywhere; }
+.picture-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.5rem; }
 
 .choices { display: flex; flex-direction: column; gap: 0.625rem; min-width: 0; }
 .choice {
@@ -306,6 +307,10 @@ h1[tabindex], h2[tabindex] { scroll-margin-top: 5rem; }
   transition: background-color 0.15s, color 0.15s;
 }
 .ctext { flex: 1; line-height: 1.5; font-size: 0.9375rem; }
+.choice-image {
+  flex: none; width: 4rem; height: 4rem; object-fit: contain; padding: 0.25rem;
+  border: 1px solid var(--line); border-radius: var(--r-sm); background: #fff;
+}
 .choice[data-state='selected'] { border-color: var(--brand); background: var(--brand-soft); box-shadow: 0 0 0 1px var(--brand); }
 .choice[data-state='selected'] .tile { background: var(--brand); color: #fff; }
 
@@ -425,12 +430,26 @@ h1[tabindex], h2[tabindex] { scroll-margin-top: 5rem; }
   .tile { width: 1.875rem; height: 1.875rem; font-size: 0.875rem; }
   .choices { gap: 0.5rem; }
   .choice { min-height: 3rem; padding: 0.5rem 0.875rem 0.5rem 0.625rem; gap: 0.75rem; }
+  .choices.has-choice-images {
+    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: stretch;
+  }
+  .choices.has-choice-images .choice {
+    flex-direction: column; align-items: center; justify-content: flex-start;
+    min-height: 0; padding: 0.625rem; gap: 0.5rem; text-align: center;
+  }
+  .choices.has-choice-images .tile { position: absolute; top: 0.5rem; left: 0.5rem; }
+  .choices.has-choice-images .choice-image { width: 100%; max-width: 9.5rem; height: 8rem; }
+  .choices.has-choice-images .ctext { flex: none; text-align: center; }
   .qdot { min-height: 2.5rem; }
   .examhead-row { padding: 0.625rem 0.875rem 0.75rem; }
   .review-item { padding: 0.875rem; }
   .scorecard { padding: 1.125rem 1rem; }
   .big-score { font-size: 2.25rem; }
   .ring { width: 8.5rem; height: 8.5rem; }
+  .qlayout.has-picture-pair .picture-frame {
+    width: 100%; aspect-ratio: 2 / 1;
+  }
+  .qlayout.has-picture-pair .picture img { height: auto; aspect-ratio: 1; }
 }
 /* picture on the left, choices on the right — as on the real exam screen */
 @media (min-width: 760px) {

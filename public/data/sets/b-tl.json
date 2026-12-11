@@ -96,7 +96,19 @@
       "answer": "B",
       "image_description": "Three shapes: [A] a white rectangle with a thick black border, [B] a red-ringed empty circle, [C] a brown-bordered rectangle with an arrow-shaped right end. Choice texts are descriptions of these pictures.",
       "image_file": null,
-      "duplicate_of": null
+      "duplicate_of": null,
+      "choice_images": {
+        "A": {
+          "file": "road-signs/created-svg/B-TL-1-06-A.svg",
+          "width": 512,
+          "height": 512
+        },
+        "C": {
+          "file": "road-signs/created-svg/B-TL-1-06-C.svg",
+          "width": 512,
+          "height": 512
+        }
+      }
     },
     {
       "id": "B-TL-1-07",
@@ -171,7 +183,14 @@
       "answer": "B",
       "image_description": "Three round signs: [A] blue circle with red border and diagonal slash, [B] solid red circle with a white horizontal bar, [C] blue circle with red border and red X. Choice texts are descriptions of these pictures.",
       "image_file": null,
-      "duplicate_of": null
+      "duplicate_of": null,
+      "choice_images": {
+        "B": {
+          "file": "road-signs/no-entry.v1.svg",
+          "width": 512,
+          "height": 512
+        }
+      }
     },
     {
       "id": "B-TL-1-12",
@@ -400,7 +419,19 @@
       "answer": "B",
       "image_description": "Three signs: [A] red-bordered warning triangle with two black upward arrows, [B] blue circle with a white down arrow on the left and a white up arrow on the right, [C] yellow rectangle with two black upward arrows and a red T-shaped bar. Choice texts are descriptions of these pictures.",
       "image_file": null,
-      "duplicate_of": null
+      "duplicate_of": null,
+      "choice_images": {
+        "B": {
+          "file": "road-signs/two-way-traffic.v1.svg",
+          "width": 512,
+          "height": 512
+        },
+        "C": {
+          "file": "road-signs/created-svg/B-TL-1-26-C.svg",
+          "width": 512,
+          "height": 512
+        }
+      }
     },
     {
       "id": "B-TL-1-27",
@@ -474,8 +505,10 @@
       },
       "answer": "B",
       "image_description": "Yellow-green circle with black border showing two walking pedestrians (a child and an adult)",
-      "image_file": null,
-      "duplicate_of": null
+      "image_file": "road-signs/signs_renamed/pedestrian-crossing.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
     },
     {
       "id": "B-TL-1-32",
@@ -624,8 +657,10 @@
       },
       "answer": "B",
       "image_description": "Red circle with diagonal slash over a black upward arrow",
-      "image_file": null,
-      "duplicate_of": null
+      "image_file": "road-signs/created-svg/B-TL-1-41.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
     },
     {
       "id": "B-TL-1-42",
@@ -699,8 +734,10 @@
       },
       "answer": "C",
       "image_description": "Yellow rounded-square sign with two flashing orange lights at the top and a blue circle containing a white arrow pointing down-left",
-      "image_file": null,
-      "duplicate_of": null
+      "image_file": "road-signs/truck_flashing_sign.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
     },
     {
       "id": "B-TL-1-47",
@@ -774,8 +811,13 @@
       },
       "answer": "A",
       "image_description": "Two stacked red-bordered warning triangles: top one with a black crossbuck and railway track symbol, bottom one with a black cross-shaped railroad crossing symbol with red lights",
-      "image_file": null,
-      "duplicate_of": null
+      "image_file": "road-signs/warning-railway-crossing.v1.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512,
+      "additional_image_file": "road-signs/created-svg/B-TL-1-51-bottom.svg",
+      "additional_image_width": 512,
+      "additional_image_height": 512
     },
     {
       "id": "B-TL-1-52",
@@ -1134,8 +1176,10 @@
       },
       "answer": "C",
       "image_description": "Red-bordered triangular warning sign showing a car tipping off the edge of a quay/embankment into water (wavy lines)",
-      "image_file": null,
-      "duplicate_of": null
+      "image_file": "road-signs/warning_quay.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
     },
     {
       "id": "B-TL-2-16",
@@ -1586,8 +1630,10 @@
       },
       "answer": "C",
       "image_description": "Tall black-and-white rectangular marker with stacked upward-pointing chevrons (V shapes) alternating black and white",
-      "image_file": null,
-      "duplicate_of": null
+      "image_file": "road-signs/signs_renamed/extra_chevron-alignment-marker.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
     },
     {
       "id": "B-TL-2-46",
@@ -2115,8 +2161,10 @@
       },
       "answer": "B",
       "image_description": "Red circle-and-slash prohibition sign over a black car horn / loudspeaker",
-      "image_file": null,
-      "duplicate_of": null
+      "image_file": "road-signs/created-svg/B-TL-3-20.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
     },
     {
       "id": "B-TL-3-21",
@@ -2266,7 +2314,19 @@
       "answer": "A",
       "image_description": "Three shapes as the choices: [A] a red ring (circle with red border, white inside), [B] a solid blue circle, [C] a brown rectangle with a pointed arrow-shaped right end",
       "image_file": null,
-      "duplicate_of": null
+      "duplicate_of": null,
+      "choice_images": {
+        "C": {
+          "file": "road-signs/extra_brown-arrow-board.svg",
+          "width": 512,
+          "height": 512
+        },
+        "B": {
+          "file": "road-signs/created-svg/B-TL-3-30-B.svg",
+          "width": 512,
+          "height": 512
+        }
+      }
     },
     {
       "id": "B-TL-3-31",
@@ -2719,8 +2779,10 @@
       },
       "answer": "B",
       "image_description": "Red-bordered warning triangle showing a main road with a side road joining from the right",
-      "image_file": null,
-      "duplicate_of": null
+      "image_file": "road-signs/side-road-junction-right-warning-sign.v1.svg",
+      "duplicate_of": null,
+      "image_width": 512,
+      "image_height": 512
     }
   ]
 }

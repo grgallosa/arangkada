@@ -9,7 +9,9 @@ export const readJSON = async (file) => JSON.parse(await fs.readFile(file, 'utf8
 
 export async function revisionFor(entry, data) {
   const hash = createHash('sha256').update(await fs.readFile(path.join(dataRoot, entry.file)));
-  for (const image of [...new Set(data.questions.map((q) => q.image_file).filter(Boolean))].sort()) {
+  const images = [...new Set(data.questions.flatMap((q) => [q.image_file, q.additional_image_file,
+    ...Object.values(q.choice_images || {}).map((img) => img.file)]).filter(Boolean))].sort();
+  for (const image of images) {
     hash.update(image).update(await fs.readFile(path.join(dataRoot, 'images', image)));
   }
   return hash.digest('hex');

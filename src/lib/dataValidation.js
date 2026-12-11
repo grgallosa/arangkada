@@ -2,8 +2,13 @@ export const CATEGORIES = ['uncategorized', 'road-signs', 'road-markings', 'traf
 const record = (v) => v !== null && typeof v === 'object' && !Array.isArray(v);
 const text = (v) => typeof v === 'string' && /\S/.test(v);
 const integer = (v) => Number.isInteger(v) && v > 0;
-export const safePath = (v) => typeof v === 'string' && /^[a-z0-9][a-z0-9./-]*$/.test(v)
+export const safePath = (v) => typeof v === 'string' && /^[A-Za-z0-9][A-Za-z0-9./_-]*$/.test(v)
   && v.split('/').every((part) => part && part !== '.' && part !== '..');
+const imageFile = (v) => v === null || (safePath(v) && /\.(svg|webp|avif|png|jpe?g)$/.test(v));
+const validChoiceImages = (v) => v === undefined || (record(v)
+  && Object.keys(v).every((key) => ['A', 'B', 'C'].includes(key))
+  && Object.values(v).every((img) => record(img) && img.file !== null && imageFile(img.file)
+    && integer(img.width) && integer(img.height)));
 
 export function validateManifest(manifest) {
   if (!record(manifest) || !integer(manifest.version) || !Array.isArray(manifest.sets) || !manifest.sets.length) {
@@ -46,6 +51,12 @@ export function validateSet(data, entry) {
         || !(q.image_file === null || (safePath(q.image_file) && /\.(svg|webp|avif|png|jpe?g)$/.test(q.image_file)))
         || !(q.image_description === null || text(q.image_description))
         || (q.image_file && (!text(q.image_description) || !integer(q.image_width) || !integer(q.image_height)))
+        || !(q.image_flip_horizontal === undefined || typeof q.image_flip_horizontal === 'boolean')
+        || !(q.additional_image_file === undefined || imageFile(q.additional_image_file))
+        || !(q.additional_image_flip_horizontal === undefined || typeof q.additional_image_flip_horizontal === 'boolean')
+        || (q.additional_image_file && (!text(q.image_description) || !integer(q.additional_image_width)
+          || !integer(q.additional_image_height)))
+        || !validChoiceImages(q.choice_images)
         || !(q.duplicate_of === null || text(q.duplicate_of))) {
       throw new Error(`Question ${q?.id || '(unknown)'} has invalid or repeated data.`);
     }
