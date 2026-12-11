@@ -2,10 +2,22 @@ import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import './styles.css';
 import App from './App.jsx';
+import ErrorBoundary from './components/ErrorBoundary.jsx';
+
+// Lightweight diagnostics for a static host: log global failures to the
+// console (no remote reporting endpoint) without masking them.
+window.addEventListener('error', (event) => {
+  console.error('[Arangkada] window error', event.message || event.error || '');
+});
+window.addEventListener('unhandledrejection', (event) => {
+  console.error('[Arangkada] unhandled rejection', event.reason || '');
+});
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <App />
+    <ErrorBoundary>
+      <App />
+    </ErrorBoundary>
   </StrictMode>
 );
 

@@ -38,7 +38,7 @@ function worker() {
     .replace('__VERSION__', 'test').replace('__PRECACHE__', JSON.stringify(['./', 'index.html', 'assets/app.js']));
   vm.runInNewContext(source, {
     self: { registration: { scope: base }, addEventListener: (name, handler) => { handlers[name] = handler; }, skipWaiting: async () => {}, clients: { claim: async () => {} } },
-    caches, fetch: network, URL, Response, Request,
+    caches, fetch: network, URL, Response, Request, AbortController, setTimeout, clearTimeout,
   });
   async function lifecycle(type) {
     const promises = [];

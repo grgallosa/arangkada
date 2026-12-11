@@ -23,6 +23,10 @@ self.addEventListener('activate', (event) => {
   })());
 });
 
+self.addEventListener('message', (event) => {
+  if (event.data && event.data.type === 'SKIP_WAITING') self.skipWaiting();
+});
+
 self.addEventListener('fetch', (event) => {
   const request = event.request;
   const url = new URL(request.url);
@@ -30,12 +34,18 @@ self.addEventListener('fetch', (event) => {
 
   if (request.mode === 'navigate') {
     event.respondWith((async () => {
-      try { return await fetch(request); }
+      // Bound the network wait so a stalled connection falls back to the
+      // cached shell instead of hanging on a blank page.
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 10000);
+      try { return await fetch(request, { signal: controller.signal }); }
       catch (_) {
         const cache = await caches.open(SHELL_CACHE);
         return (await cache.match(absolute('index.html')))
           || (await cache.match(absolute('./')))
           || new Response('App unavailable offline.', { status: 503, headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
+      } finally {
+        clearTimeout(timer);
       }
     })());
     return;

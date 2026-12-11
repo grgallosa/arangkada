@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://grgallosa.github.io/arangkada/sitemap.xml
