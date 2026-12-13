@@ -4,7 +4,51 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 
-// Cache the app shell for offline launch. Question data is always fetched online.
+const DEFAULT_SITE_URL = 'https://grgallosa.github.io/arangkada/';
+
+function normalizeSiteUrl(raw) {
+  const value = (raw || '').trim() || DEFAULT_SITE_URL;
+  return value.endsWith('/') ? value : `${value}/`;
+}
+
+function seoAndPreloadPlugin() {
+  let outDir = 'dist';
+  const configuredSiteUrl = (process.env.SITE_URL || '').trim();
+  const siteUrl = normalizeSiteUrl(configuredSiteUrl);
+
+  return {
+    name: 'lto-seo-and-preload',
+    configResolved(cfg) { outDir = path.resolve(cfg.root, cfg.build.outDir); },
+    transformIndexHtml: {
+      order: 'post',
+      handler(html, ctx) {
+        let out = html.replaceAll('__SITE_URL__', siteUrl);
+        if (ctx.bundle) {
+          const fontFile = Object.keys(ctx.bundle).find((k) => k.endsWith('.woff2') && k.includes('inter-latin'));
+          if (fontFile) {
+            const tag = `    <link rel="preload" as="font" type="font/woff2" href="./${fontFile}" crossorigin />\n`;
+            out = out.replace('  </head>', `${tag}  </head>`);
+          }
+        }
+        return out;
+      },
+    },
+    closeBundle() {
+      const sitemap = configuredSiteUrl
+        ? `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url>\n    <loc>${siteUrl}</loc>\n    <changefreq>monthly</changefreq>\n    <priority>1.0</priority>\n  </url>\n</urlset>\n`
+        : `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"></urlset>\n`;
+      fs.writeFileSync(path.join(outDir, 'sitemap.xml'), sitemap);
+
+      const robotsPath = path.join(outDir, 'robots.txt');
+      if (fs.existsSync(robotsPath) && configuredSiteUrl) {
+        const robots = fs.readFileSync(robotsPath, 'utf8').trimEnd();
+        fs.writeFileSync(robotsPath, `${robots}\n\nSitemap: ${siteUrl}sitemap.xml\n`);
+      }
+    },
+  };
+}
+
+// Cache the app shell for offline launch; question data is cached at runtime.
 function serviceWorkerPlugin() {
   let outDir = 'dist';
   return {
@@ -37,5 +81,5 @@ function serviceWorkerPlugin() {
 
 export default defineConfig({
   base: './', // relative URLs so it works from any sub-path (GitHub Pages etc.)
-  plugins: [react(), serviceWorkerPlugin()],
+  plugins: [react(), seoAndPreloadPlugin(), serviceWorkerPlugin()],
 });

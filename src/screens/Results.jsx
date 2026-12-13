@@ -1,7 +1,33 @@
 import { useEffect, useRef } from 'react';
 import Icon from '../components/Icon.jsx';
 import Picture from '../components/Picture.jsx';
-import { languageName } from '../lib/loader.js';
+import { imageUrl, languageName } from '../lib/loader.js';
+
+function AnswerLine({ kind, label, q, letter }) {
+  const img = letter ? q.choice_images?.[letter] : null;
+  return (
+    <p className={`answer-line ${kind}`}>
+      <Icon name={kind === 'good' ? 'check' : 'x'} size={18} />
+      {img && (
+        <img
+          className="choice-image"
+          src={imageUrl(img.file)}
+          alt=""
+          aria-hidden="true"
+          width={img.width}
+          height={img.height}
+          loading="lazy"
+          decoding="async"
+          onError={(e) => { e.currentTarget.style.display = 'none'; }}
+        />
+      )}
+      <span>
+        <strong>{label}: </strong>
+        {letter ? `${letter}. ${q.choices[letter]}` : 'No answer'}
+      </span>
+    </p>
+  );
+}
 
 export default function Results({ result, onNew, onRetake, busy }) {
   const { score, config } = result;
@@ -43,14 +69,8 @@ export default function Results({ result, onNew, onRetake, busy }) {
                 <span className="qnum">Part {q.part} · Question {q.number}</span>
                 <Picture q={q} loading="lazy" />
                 <p className="qtext">{q.question}</p>
-                <p className="answer-line bad">
-                  <Icon name="x" size={18} />
-                  <span><strong>Your answer: </strong>{chosen ? `${chosen}. ${q.choices[chosen]}` : 'No answer'}</span>
-                </p>
-                <p className="answer-line good">
-                  <Icon name="check" size={18} />
-                  <span><strong>Correct answer: </strong>{q.answer}. {q.choices[q.answer]}</span>
-                </p>
+                <AnswerLine kind="bad" label="Your answer" q={q} letter={chosen} />
+                <AnswerLine kind="good" label="Correct answer" q={q} letter={q.answer} />
               </li>
             ))}
           </ol>

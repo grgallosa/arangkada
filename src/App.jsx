@@ -1,11 +1,14 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { Suspense, lazy, useCallback, useEffect, useMemo, useState } from 'react';
 import { KEYS, load, save } from './lib/storage.js';
 import { buildGroups, loadManifest, languageName } from './lib/loader.js';
 import useExamSession from './hooks/useExamSession.js';
 import Icon from './components/Icon.jsx';
 import Setup from './screens/Setup.jsx';
-import QuizRunner from './screens/QuizRunner.jsx';
-import Results from './screens/Results.jsx';
+
+const loadQuizRunner = () => import('./screens/QuizRunner.jsx');
+const loadResults = () => import('./screens/Results.jsx');
+const QuizRunner = lazy(loadQuizRunner);
+const Results = lazy(loadResults);
 
 const coverageName = (c) => (c === 'all' ? 'All parts' : `Part ${c}`);
 
@@ -18,6 +21,22 @@ export default function App() {
   const [discarding, setDiscarding] = useState(false);
 
   useEffect(() => { save(KEYS.shuffle, shuffleOrder); }, [shuffleOrder]);
+
+  // Prefetch lazy exam/result screens during idle time unless on Data Saver / 2G.
+  useEffect(() => {
+    const conn = typeof navigator !== 'undefined' ? navigator.connection : null;
+    if (conn?.saveData || (typeof conn?.effectiveType === 'string' && conn.effectiveType.includes('2g'))) return undefined;
+    const run = () => {
+      loadQuizRunner().catch(() => {});
+      loadResults().catch(() => {});
+    };
+    if (typeof window.requestIdleCallback === 'function') {
+      const id = window.requestIdleCallback(run, { timeout: 3000 });
+      return () => window.cancelIdleCallback?.(id);
+    }
+    const timer = window.setTimeout(run, 1500);
+    return () => window.clearTimeout(timer);
+  }, []);
 
   // ---- navigation (browser back button works) ----
   useEffect(() => {
@@ -58,7 +77,7 @@ export default function App() {
     body = (
       <div className="stack">
         <p className="notice bad">Could not load the question bank. {error}</p>
-        <p>Check your connection and try again. An internet connection is needed to load the question bank.</p>
+        <p>Check your connection and try again. An internet connection is needed the first time you load the question bank — once loaded, it works offline.</p>
         <button type="button" className="btn primary" onClick={() => { setError(null); setReloadKey((k) => k + 1); }}>Try again</button>
       </div>
     );
@@ -66,17 +85,23 @@ export default function App() {
     body = <p className="empty" role="status">Loading questions…</p>;
   } else if (view === 'exam') {
     body = (
-      <QuizRunner
-        key={exam.startedAt}
-        session={exam}
-        byId={byId}
-        onAnswer={answer}
-        onIndex={setIndex}
-        onFinish={finish}
-      />
+      <Suspense fallback={<p className="empty" role="status">Loading exam…</p>}>
+        <QuizRunner
+          key={exam.startedAt}
+          session={exam}
+          byId={byId}
+          onAnswer={answer}
+          onIndex={setIndex}
+          onFinish={finish}
+        />
+      </Suspense>
     );
   } else if (view === 'result') {
-    body = <Results result={result} onNew={() => go('setup')} onRetake={retake} busy={busy} />;
+    body = (
+      <Suspense fallback={<p className="empty" role="status">Loading results…</p>}>
+        <Results result={result} onNew={() => go('setup')} onRetake={retake} busy={busy} />
+      </Suspense>
+    );
   } else {
     const banner = exam && (
       <section className="resume" aria-label="Exam in progress">

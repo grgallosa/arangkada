@@ -98,7 +98,7 @@
       "answer": "B",
       "image_description": "Three shapes: [A] a white rectangle with a thick black border, [B] a red-ringed empty circle, [C] a brown-bordered rectangle with an arrow-shaped right end. Choice texts are descriptions of these pictures.",
       "image_file": null,
-      "duplicate_of": null,
+      "duplicate_of": "B-TL-3-30",
       "choice_images": {
         "A": {
           "file": "road-signs/created-svg/B-TL-1-06-A.svg",

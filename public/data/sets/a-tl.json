@@ -536,8 +536,8 @@
       "answer": "C",
       "image_description": "Photo of a road with a solid white edge line along the shoulder and a red arrow pointing at it",
       "image_file": "road-signs/edge-line.webp",
-      "image_width": 640,
-      "image_height": 480,
+      "image_width": 480,
+      "image_height": 360,
       "duplicate_of": null
     },
     {

@@ -278,21 +278,23 @@ export default function Setup({ groups, shuffleOrder, onShuffle, onStart, resume
                 <div className="summary-row">
                   <dt>Question order</dt>
                   <dd className="summary-control">
-                    <label className="toggle">
-                      <span className="opt-text">
-                        <strong>Shuffle questions</strong>
-                        <span className="muted">{shuffleOrder ? 'Random order' : 'Original order'}. Choices stay A, B, C.</span>
-                      </span>
-                      <input type="checkbox" role="switch" checked={shuffleOrder} onChange={(e) => onShuffle(e.target.checked)} />
-                      <span className="switch-ui" aria-hidden="true" />
-                    </label>
+                    <Segmented
+                      name="order"
+                      label="Question order"
+                      value={shuffleOrder ? 'shuffled' : 'ordered'}
+                      onChange={(value) => onShuffle(value === 'shuffled')}
+                      options={[
+                        { value: 'ordered', label: 'In order' },
+                        { value: 'shuffled', label: 'Shuffled' },
+                      ]}
+                    />
                   </dd>
                 </div>
               </dl>
               {ready && coverage != null && (
                 <p className="note">
                   <strong>Note</strong>
-                  No answers are shown until you finish. You need {passMark(total, SETTINGS.passingPercent)} of {total} correct ({SETTINGS.passingPercent}%) to pass.
+                  {passMark(total, SETTINGS.passingPercent)} of {total} ({SETTINGS.passingPercent}%) to pass. No answers are shown until you finish.
                 </p>
               )}
             </>
