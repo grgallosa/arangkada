@@ -13,7 +13,8 @@ function normalizeSiteUrl(raw) {
 
 function seoAndPreloadPlugin() {
   let outDir = 'dist';
-  const configuredSiteUrl = (process.env.SITE_URL || '').trim();
+  const vercelUrl = (process.env.VERCEL_PROJECT_PRODUCTION_URL || process.env.VERCEL_URL || '').trim();
+  const configuredSiteUrl = (process.env.SITE_URL || '').trim() || (vercelUrl ? `https://${vercelUrl}/` : '');
   const siteUrl = normalizeSiteUrl(configuredSiteUrl);
 
   return {
